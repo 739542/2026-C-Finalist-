@@ -1,0 +1,105 @@
+% ============================================================
+% 6.memo.tex  (Embedded Memorandum for MCM/ICM 2026 Problem C)
+% Usage in main.tex: \clearpage \input{6.memo.tex} \clearpage
+% NOTE: This file contains NO preamble and NO \documentclass.
+% ============================================================
+
+% --------- page break + optional page style ----------
+\clearpage
+% 若主模板带页眉页脚且你希望 Memo 页面更“干净”，可取消注释：
+% \thispagestyle{plain}   % 或 empty（取决于主模板定义）
+% \thispagestyle{empty}
+
+% --------- Title ----------
+\begin{center}
+    {\Large\bfseries MEMORANDUM}
+\end{center}
+
+\vspace{0.3em}
+\noindent\rule{\textwidth}{0.4pt}
+\vspace{0.6em}
+
+% --------- Header block (To/From/Date/Subject + optional CC/Attachments) ----------
+% 只用 tabular（不依赖 tabularx），确保最大兼容性
+\noindent\begin{tabular}{@{}p{0.14\textwidth}p{0.84\textwidth}@{}}
+
+\textbf{To:}      & Producers, \textit{Dancing with the Stars} (DWTS) \\[0.25em]
+
+\textbf{From:}    & MCM/ICM 2026 Team \#\underline{2619541} (Problem C) \\[0.25em]
+
+\textbf{Date:}    & 2 February 2026 \\[0.25em]
+
+\textbf{Subject:} & Impact of Combining Judge Scores and Fan Votes: Evidence and Recommendations Based on Q1--Q4 \\[0.25em]
+
+%\textbf{CC:}      & Executive Producer / Voting Operations Partner / Rules \& Compliance Lead (optional) \\[0.25em]
+\textbf{Attach:}  & (optional) A. One-page rule comparison; B. Parameter notes; C. Case review of controversial weeks
+\end{tabular}
+
+\vspace{0.6em}
+\noindent\rule{\textwidth}{0.4pt}
+\vspace{0.8em}
+
+% ============================================================
+% Body (Memo should be non-technical but evidence-backed)
+% ============================================================
+
+\noindent\textbf{Purpose.}
+This memorandum summarizes our findings on how DWTS outcomes change under different methods of combining judge scores and fan votes, and offers actionable guidance for future seasons. Our goal is to support a voting system that balances (i) competitive credibility, (ii) audience agency, and (iii) week-to-week narrative uncertainty, while minimizing avoidable controversy.
+
+\vspace{0.4em}
+
+\noindent\textbf{Evidence base (Q1--Q4).}
+Because fan vote counts are not publicly observed, our analysis proceeds in a rule-consistent manner:
+(i) we infer plausible weekly fan vote shares consistent with observed eliminations (Q1);
+(ii) we compare aggregation rules using week-level counterfactuals holding the same contestants and judge inputs fixed (Q2);
+(iii) we quantify how judge performance and fan support jointly relate to elimination risk (Q3);
+and (iv) we evaluate an interpretable improvement to standard aggregation rules designed to reduce extreme-outcome risk (Q4).
+
+\vspace{0.4em}
+
+\noindent\textbf{Key findings.}
+\begin{itemize}
+    \item \textbf{Aggregation choice meaningfully changes eliminations.}
+    Switching between Rank-based aggregation and Percent-based aggregation changes the eliminated contestant in a substantial fraction of elimination weeks. In our evaluation, the average probability of a different elimination is approximately \textbf{0.260} (about one in four elimination weeks).
+
+    \item \textbf{Percent-based aggregation better reflects overall audience ordering.}
+    Percent-based aggregation shows higher agreement with fan support ordering across contestants (average rank-correlation approximately \textbf{0.765} versus \textbf{0.678} for Rank-based aggregation). Intuitively, Percent retains vote-margin information; Rank compresses large margins and can disproportionately amplify small rank shifts near the cutoff.
+
+    \item \textbf{Both channels matter; over-correcting either direction creates risk.}
+    Our elimination-risk analysis indicates that both judge performance and fan support materially reduce elimination likelihood. Reducing fan influence too far undermines participation and viewer trust; allowing extreme vote blocs to dominate can undermine competitive credibility and increase reputational risk.
+
+    \item \textbf{Judges’ Save is best treated as an exception-handling tool, not a substitute for transparent rules.}
+    A Save mechanism can protect strong technical performers when short-term voting fluctuations place them at risk, but discretionary intervention can also increase perceived unfairness if criteria are not explicit and stable.
+\end{itemize}
+
+\vspace{0.4em}
+
+\noindent\textbf{Recommendations for future seasons.}
+\begin{enumerate}
+    \item \textbf{Use Percent-based aggregation as the default backbone.}
+    It more directly translates audience support into outcomes and is easier to explain to viewers, reducing “black-box” perceptions.
+
+    \item \textbf{Add a pre-announced safeguard against extreme vote-lock-in.}
+    When fan votes become unusually concentrated, apply a monotone compression that \emph{preserves ordering} but reduces excessive margins. This mitigates cases where performance becomes effectively irrelevant due to outsized vote blocs.
+
+    \item \textbf{Adopt stage-dependent weighting to reflect season goals.}
+    Use relatively higher audience influence early to encourage engagement, and gradually increase the role of technical judging later to strengthen the credibility of finalists and the champion.
+
+    \item \textbf{If keeping Judges’ Save, constrain and standardize it.}
+    Limit its scope (e.g., only within Bottom-2), specify when it can be used (e.g., mid-to-late season), and tie it to transparent performance-based criteria. This preserves its “professional safeguard” function while reducing perceived arbitrariness.
+\end{enumerate}
+
+\vspace{0.4em}
+
+\noindent\textbf{Action requested.}
+We recommend the production team make three decisions before the next season begins and communicate them clearly:
+(1) adopt Percent as the default aggregation backbone;
+(2) decide whether to implement the extreme-vote safeguard (with published trigger/strength parameters);
+and (3) retain or retire Judges’ Save (and, if retained, publish its constraints and criteria).
+
+\vspace{0.4em}
+
+\noindent\textbf{Bottom line.}
+A Percent-based backbone with a transparent safeguard and stage-dependent weighting offers an interpretable, auditable approach that preserves audience participation while reducing the risk of outcomes that conflict sharply with technical performance. If Judges’ Save remains, it should be rule-bound and minimally discretionary.
+
+% --------- end of memo ----------

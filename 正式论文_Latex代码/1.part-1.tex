@@ -1,0 +1,64 @@
+\section{Introduction}
+
+\subsection{Problem Background}
+
+Reality television competitions operate on a delicate mechanism of social choice, balancing expert evaluation with public participation to maintain both competitive integrity and commercial viability. The U.S. franchise \textit{Dancing with the Stars} (DWTS) exemplifies this dynamic system, where the trajectory of contestants is determined by aggregating two heterogeneous data streams: technical scoring by a panel of professional judges and popularity voting by the viewing audience. This dual-input architecture creates an inherent tension between meritocracy, which rewards dance proficiency, and democracy, which reflects viewer engagement and celebrity charisma. Although producers may welcome a degree of variance to boost excitement, extreme discrepancies where technically inferior contestants survive due to overwhelming fan support --exemplified by the controversial longevity of contestants like Jerry Rice and the victory of Bobby Bones --threaten the fundamental fairness of the competition.
+
+To mitigate these anomalies, the show's voting architecture has undergone significant structural evolution over its 34 seasons, oscillating between varying aggregation methods. Initially relying on a rank-based summation, the show transitioned to a percentage-based weighted averaging system following early controversies, only to revert to ranks and introduce a conditional ``Judges' Save'' mechanism in later seasons. These historical shifts suggest that the optimal method for combining ordinal rank data with cardinal score data remains an unresolved optimization problem. The complexity of this analysis is compounded by the opacity of the fan voting data, which is a closely guarded secret and unavailable for direct analysis. Consequently, rigorously evaluating the fairness of these voting schemes requires solving an inverse problem: reconstructing the latent distribution of public preference based on sparse historical elimination constraints. This study aims to mathematically deconstruct these aggregation methods, estimate the hidden parameters of fan influence, and ultimately propose a robust voting framework that harmonizes the discordant objectives of technical fairness and audience retention.
+
+\subsection{Restatement of the Problem}
+\subsection{Restatement of the Problem}
+
+This study investigates how a televised competition that integrates expert judging and audience participation translates heterogeneous evaluations into elimination and final standings, and how alternative aggregation rules may shift competitive outcomes across seasons.
+
+Problem One concerns recovering the audience support signal that is not directly observed. The goal is to infer plausible fan-voting outcomes for each contestant in each week of participation that are consistent with the publicly recorded eliminations. This problem also requires quantifying how reliably such reconstructions can reproduce the observed elimination history and how the uncertainty of the inferred fan support varies across contestants and weeks.
+
+Problem Two focuses on evaluating the consequences of alternative aggregation rules used to combine judge’ assessments and fan support. The objective is to compare, season by season, how rank-based versus percentage-based aggregation alters elimination and final-placement outcomes, and whether either rule systematically amplifies the influence of fan preferences. This problem further examines high-disagreement “controversy” cases, asking whether changing the aggregation rule would have changed the outcome and how an additional procedure in which judges select an elimination from the bottom subset would modify those results. Based on these comparative findings, the task is to formulate a principled recommendation for future seasons regarding both the aggregation rule and the use of judge intervention.
+
+Problem Three addresses the determinants of competitive success attributable to professional partners and to celebrity characteristics available in the data. The goal is to assess how these factors affect overall advancement and to determine whether their associations differ between judge’ scoring patterns and audience support patterns.
+
+Problem Four asks for the design of an alternative weekly scoring-and-elimination system that is more desirable under an explicit notion of fairness or show quality. The objective is to justify why producers should prefer the proposed system, supported by evidence-based reasoning grounded in historical performance.
+
+Problem Five concerns communicating the results in a producer-facing manner. The goal is to deliver a concise memo that summarizes the key implications of how judges’ scores and fan support are combined and provides actionable recommendations for future seasons, alongside the full technical report.
+
+
+\subsection{Our Work}
+
+%-----------模型假设-------------------%
+\subsection{Assumptions}
+
+%-----------符号说明-------------------%
+\subsection{Notations}
+
+%\newpage
+%\section{Assumptions}
+
+%\newpage
+%\section{Notations}
+
+
+\begin{table}[H]
+\centering
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{c l l}
+\toprule
+\textbf{Symbol} & \textbf{Definition} & \textbf{Domain/Note} \\
+\midrule
+\multicolumn{3}{l}{\textit{Indices and Sets}} \\
+$s,t$ & Indices for season and week & $s\in\{1,\dots,34\}$; $t$ is within-season week index \\
+$C_{s,t}$ & Set of active contestants in week $t$ of season $s$ & $|C_{s,t}|\ge 3$ \\
+$E_{s,t}$ & Set of eliminated contestants in week $(s,t)$ & $E_{s,t}\subset C_{s,t}$ \\
+$m_{s,t}$ & Number of eliminations in week $(s,t)$ & $m_{s,t}=|E_{s,t}|$ \\
+\midrule
+\multicolumn{3}{l}{\textit{Model Variables \& Parameters}} \\
+$\mathbf{v}_{s,t}$ & Latent fan vote share vector (unknown) & $\mathbf{v}_{s,t}\in\Delta^{|C_{s,t}|-1}$ (simplex) \\
+$\mathbf{p}^{J}_{s,t}$ & Normalized judge score share vector (observed) &
+$\mathbf{p}^{J}_{s,t}=(p^{J}_{i,s,t})_{i\in C_{s,t}},\;
+p^{J}_{i,s,t}=\frac{J_{i,s,t}}{\sum_{k\in C_{s,t}}J_{k,s,t}}$ \\
+$\mathcal{A}_{s,t}$ & Rule-compatibility (feasible) set for $\mathbf{v}_{s,t}$ &
+$\mathcal{A}_{s,t}\subseteq \Delta^{|C_{s,t}|-1}$, induced by the season rule \\
+$\alpha,\beta$ & Hyperparameters in the proposal/prior $\pi(\mathbf{v}_{s,t})$ &
+Tuned via posterior predictive checks (PPC) \\
+\bottomrule
+\end{tabular}
+\end{table}

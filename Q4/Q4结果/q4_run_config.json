@@ -1,0 +1,23 @@
+{
+  "season_col": "season",
+  "week_col": "week",
+  "score_col": "wt_avg",
+  "celeb_col": "celebrity_name",
+  "pro_col": "ballroom_partner",
+  "pair_id_col": "pair_id",
+  "results_col": "results",
+  "posterior_pkl_path": "E:\\PYthonCode\\2026_MCM_Problem_C\\data\\Q4data\\posterior_votes.pkl",
+  "M": 2000,
+  "tau": 2.0,
+  "kappa": 1.0,
+  "gamma_min": 0.35,
+  "eps_vote": 1e-12,
+  "w_min": 0.5,
+  "w_max": 0.7,
+  "finalists_default": 3,
+  "use_guardrail": true,
+  "guardrail_last_weeks": 3,
+  "guardrail_topK": 2,
+  "out_dir": "data\\Q4data",
+  "compute_baselines": true
+}

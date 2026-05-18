@@ -1,0 +1,22 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# GitHub blocks regular Git pushes for files over 100 MB.
+# The Parquet version in the same directory is much smaller and remains trackable.
+Q3/Q3结果/vote_samples.csv

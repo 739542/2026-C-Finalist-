@@ -1,0 +1,2250 @@
+season,week,pair_id,p_elim_pags
+1,2,1||Evander Holyfield||Edyta Sliwinska,0.264
+1,2,1||Joey McIntyre||Ashly DelGrosso,0.022
+1,2,1||John O'Hurley||Charlotte Jorgensen,0.0045
+1,2,1||Kelly Monaco||Alec Mazo,0.257
+1,2,1||Rachel Hunter||Jonathan Roberts,0.0145
+1,2,1||Trista Sutter||Louis van Amstel,0.438
+1,3,1||Evander Holyfield||Edyta Sliwinska,0.895
+1,3,1||Joey McIntyre||Ashly DelGrosso,0.024
+1,3,1||John O'Hurley||Charlotte Jorgensen,0.0455
+1,3,1||Kelly Monaco||Alec Mazo,0.0285
+1,3,1||Rachel Hunter||Jonathan Roberts,0.007
+1,4,1||Joey McIntyre||Ashly DelGrosso,0.0105
+1,4,1||John O'Hurley||Charlotte Jorgensen,0.9895
+1,4,1||Kelly Monaco||Alec Mazo,0.0
+1,4,1||Rachel Hunter||Jonathan Roberts,0.0
+2,1,2||Drew Lachey||Cheryl Burke,0.0
+2,1,2||George Hamilton||Edyta Sliwinska,0.0005
+2,1,2||Giselle Fernandez||Jonathan Roberts,0.0
+2,1,2||Jerry Rice||Anna Trebunskaya,0.0005
+2,1,2||Kenny Mayne||Andrea Hale,0.558
+2,1,2||Lisa Rinna||Louis van Amstel,0.001
+2,1,2||Master P||Ashly DelGrosso,0.4385
+2,1,2||Stacy Keibler||Tony Dovolani,0.0005
+2,1,2||Tatum O'Neal||Nick Kosovich,0.0
+2,1,2||Tia Carrere||Maksim Chmerkoskiy,0.001
+2,2,2||Drew Lachey||Cheryl Burke,0.0
+2,2,2||George Hamilton||Edyta Sliwinska,0.001
+2,2,2||Giselle Fernandez||Jonathan Roberts,0.0005
+2,2,2||Jerry Rice||Anna Trebunskaya,0.0005
+2,2,2||Lisa Rinna||Louis van Amstel,0.0005
+2,2,2||Master P||Ashly DelGrosso,0.326
+2,2,2||Stacy Keibler||Tony Dovolani,0.0
+2,2,2||Tatum O'Neal||Nick Kosovich,0.67
+2,2,2||Tia Carrere||Maksim Chmerkoskiy,0.0015
+2,3,2||Drew Lachey||Cheryl Burke,0.0
+2,3,2||George Hamilton||Edyta Sliwinska,0.042
+2,3,2||Giselle Fernandez||Jonathan Roberts,0.367
+2,3,2||Jerry Rice||Anna Trebunskaya,0.247
+2,3,2||Lisa Rinna||Louis van Amstel,0.001
+2,3,2||Master P||Ashly DelGrosso,0.3425
+2,3,2||Stacy Keibler||Tony Dovolani,0.0
+2,3,2||Tia Carrere||Maksim Chmerkoskiy,0.0005
+2,4,2||Drew Lachey||Cheryl Burke,0.0
+2,4,2||George Hamilton||Edyta Sliwinska,0.002
+2,4,2||Jerry Rice||Anna Trebunskaya,0.0045
+2,4,2||Lisa Rinna||Louis van Amstel,0.0035
+2,4,2||Master P||Ashly DelGrosso,0.98
+2,4,2||Stacy Keibler||Tony Dovolani,0.004
+2,4,2||Tia Carrere||Maksim Chmerkoskiy,0.006
+2,5,2||Drew Lachey||Cheryl Burke,0.014
+2,5,2||George Hamilton||Edyta Sliwinska,0.039
+2,5,2||Jerry Rice||Anna Trebunskaya,0.0
+2,5,2||Lisa Rinna||Louis van Amstel,0.045
+2,5,2||Stacy Keibler||Tony Dovolani,0.0005
+2,5,2||Tia Carrere||Maksim Chmerkoskiy,0.9015
+2,6,2||Drew Lachey||Cheryl Burke,0.0
+2,6,2||George Hamilton||Edyta Sliwinska,0.9405
+2,6,2||Jerry Rice||Anna Trebunskaya,0.0
+2,6,2||Lisa Rinna||Louis van Amstel,0.0595
+2,6,2||Stacy Keibler||Tony Dovolani,0.0
+2,7,2||Drew Lachey||Cheryl Burke,0.0
+2,7,2||Jerry Rice||Anna Trebunskaya,0.132
+2,7,2||Lisa Rinna||Louis van Amstel,0.868
+2,7,2||Stacy Keibler||Tony Dovolani,0.0
+3,1,3||Emmitt Smith||Cheryl Burke,0.0
+3,1,3||Harry Hamlin||Ashly DelGrosso,0.0
+3,1,3||Jerry Springer||Kym Johnson,0.0
+3,1,3||Joey Lawrence||Edyta Sliwinska,0.0
+3,1,3||Mario Lopez||Karina Smirnoff,0.0
+3,1,3||Monique Coleman||Louis van Amstel,0.0
+3,1,3||Sara Evans||Tony Dovolani,0.0
+3,1,3||Shanna Moakler||Jesse DeSoto,0.0
+3,1,3||Tucker Carlson||Elena Grinenko,1.0
+3,1,3||Vivica A. Fox||Nick Kosovich,0.0
+3,1,3||Willa Ford||Maksim Chmerkoskiy,0.0
+3,2,3||Emmitt Smith||Cheryl Burke,0.0
+3,2,3||Harry Hamlin||Ashly DelGrosso,0.008
+3,2,3||Jerry Springer||Kym Johnson,0.024
+3,2,3||Joey Lawrence||Edyta Sliwinska,0.0
+3,2,3||Mario Lopez||Karina Smirnoff,0.003
+3,2,3||Monique Coleman||Louis van Amstel,0.0
+3,2,3||Sara Evans||Tony Dovolani,0.007
+3,2,3||Shanna Moakler||Jesse DeSoto,0.958
+3,2,3||Vivica A. Fox||Nick Kosovich,0.0
+3,2,3||Willa Ford||Maksim Chmerkoskiy,0.0
+3,3,3||Emmitt Smith||Cheryl Burke,0.051
+3,3,3||Harry Hamlin||Ashly DelGrosso,0.9295
+3,3,3||Jerry Springer||Kym Johnson,0.0195
+3,3,3||Joey Lawrence||Edyta Sliwinska,0.0
+3,3,3||Mario Lopez||Karina Smirnoff,0.0
+3,3,3||Monique Coleman||Louis van Amstel,0.0
+3,3,3||Sara Evans||Tony Dovolani,0.0
+3,3,3||Vivica A. Fox||Nick Kosovich,0.0
+3,3,3||Willa Ford||Maksim Chmerkoskiy,0.0
+3,4,3||Emmitt Smith||Cheryl Burke,0.0
+3,4,3||Jerry Springer||Kym Johnson,0.0505
+3,4,3||Joey Lawrence||Edyta Sliwinska,0.0
+3,4,3||Mario Lopez||Karina Smirnoff,0.0
+3,4,3||Monique Coleman||Louis van Amstel,0.0
+3,4,3||Sara Evans||Tony Dovolani,0.11
+3,4,3||Vivica A. Fox||Nick Kosovich,0.8395
+3,4,3||Willa Ford||Maksim Chmerkoskiy,0.0
+3,5,3||Emmitt Smith||Cheryl Burke,0.0
+3,5,3||Jerry Springer||Kym Johnson,0.1085
+3,5,3||Joey Lawrence||Edyta Sliwinska,0.051
+3,5,3||Mario Lopez||Karina Smirnoff,0.0
+3,5,3||Monique Coleman||Louis van Amstel,0.0
+3,5,3||Sara Evans||Tony Dovolani,0.104
+3,5,3||Willa Ford||Maksim Chmerkoskiy,0.7365
+3,7,3||Emmitt Smith||Cheryl Burke,0.0
+3,7,3||Jerry Springer||Kym Johnson,1.0
+3,7,3||Joey Lawrence||Edyta Sliwinska,0.0
+3,7,3||Mario Lopez||Karina Smirnoff,0.0
+3,7,3||Monique Coleman||Louis van Amstel,0.0
+3,8,3||Emmitt Smith||Cheryl Burke,0.0
+3,8,3||Joey Lawrence||Edyta Sliwinska,0.0
+3,8,3||Mario Lopez||Karina Smirnoff,0.0
+3,8,3||Monique Coleman||Louis van Amstel,1.0
+4,2,4||Apolo Anton Ohno||Julianne Hough,0.0
+4,2,4||Billy Ray Cyrus||Karina Smirnoff,0.0
+4,2,4||Clyde Drexler||Elena Grinenko,0.0
+4,2,4||Heather Mills||Jonathan Roberts,0.0
+4,2,4||Ian Ziering||Cheryl Burke,0.0
+4,2,4||Joey Fatone||Kym Johnson,0.0
+4,2,4||John Ratzenberger||Edyta Sliwinska,0.0
+4,2,4||Laila Ali||Maksim Chmerkoskiy,0.0
+4,2,4||Leeza Gibbons||Tony Dovolani,0.0
+4,2,4||Paulina Porizkova||Alec Mazo,1.0
+4,2,4||Shandi Finnessey||Brian Fortuna,0.0
+4,3,4||Apolo Anton Ohno||Julianne Hough,0.0
+4,3,4||Billy Ray Cyrus||Karina Smirnoff,0.0
+4,3,4||Clyde Drexler||Elena Grinenko,0.2025
+4,3,4||Heather Mills||Jonathan Roberts,0.0
+4,3,4||Ian Ziering||Cheryl Burke,0.0
+4,3,4||Joey Fatone||Kym Johnson,0.0
+4,3,4||John Ratzenberger||Edyta Sliwinska,0.0155
+4,3,4||Laila Ali||Maksim Chmerkoskiy,0.0
+4,3,4||Leeza Gibbons||Tony Dovolani,0.0
+4,3,4||Shandi Finnessey||Brian Fortuna,0.782
+4,4,4||Apolo Anton Ohno||Julianne Hough,0.0
+4,4,4||Billy Ray Cyrus||Karina Smirnoff,0.0
+4,4,4||Clyde Drexler||Elena Grinenko,0.026
+4,4,4||Heather Mills||Jonathan Roberts,0.0
+4,4,4||Ian Ziering||Cheryl Burke,0.0
+4,4,4||Joey Fatone||Kym Johnson,0.0
+4,4,4||John Ratzenberger||Edyta Sliwinska,0.0
+4,4,4||Laila Ali||Maksim Chmerkoskiy,0.0
+4,4,4||Leeza Gibbons||Tony Dovolani,0.974
+4,5,4||Apolo Anton Ohno||Julianne Hough,0.0
+4,5,4||Billy Ray Cyrus||Karina Smirnoff,0.0
+4,5,4||Clyde Drexler||Elena Grinenko,1.0
+4,5,4||Heather Mills||Jonathan Roberts,0.0
+4,5,4||Ian Ziering||Cheryl Burke,0.0
+4,5,4||Joey Fatone||Kym Johnson,0.0
+4,5,4||John Ratzenberger||Edyta Sliwinska,0.0
+4,5,4||Laila Ali||Maksim Chmerkoskiy,0.0
+4,6,4||Apolo Anton Ohno||Julianne Hough,0.0
+4,6,4||Billy Ray Cyrus||Karina Smirnoff,0.0915
+4,6,4||Heather Mills||Jonathan Roberts,0.6835
+4,6,4||Ian Ziering||Cheryl Burke,0.0
+4,6,4||Joey Fatone||Kym Johnson,0.0
+4,6,4||John Ratzenberger||Edyta Sliwinska,0.225
+4,6,4||Laila Ali||Maksim Chmerkoskiy,0.0
+4,7,4||Apolo Anton Ohno||Julianne Hough,0.0
+4,7,4||Billy Ray Cyrus||Karina Smirnoff,0.3325
+4,7,4||Ian Ziering||Cheryl Burke,0.0
+4,7,4||Joey Fatone||Kym Johnson,0.0
+4,7,4||John Ratzenberger||Edyta Sliwinska,0.6675
+4,7,4||Laila Ali||Maksim Chmerkoskiy,0.0
+4,8,4||Apolo Anton Ohno||Julianne Hough,0.0
+4,8,4||Billy Ray Cyrus||Karina Smirnoff,1.0
+4,8,4||Ian Ziering||Cheryl Burke,0.0
+4,8,4||Joey Fatone||Kym Johnson,0.0
+4,8,4||Laila Ali||Maksim Chmerkoskiy,0.0
+4,9,4||Apolo Anton Ohno||Julianne Hough,0.0
+4,9,4||Ian Ziering||Cheryl Burke,1.0
+4,9,4||Joey Fatone||Kym Johnson,0.0
+4,9,4||Laila Ali||Maksim Chmerkoskiy,0.0
+5,1,5||Albert Reed||Anna Trebunskaya,0.0
+5,1,5||Cameron Mathison||Edyta Sliwinska,0.0
+5,1,5||Floyd Mayweather Jr.||Karina Smirnoff,0.0
+5,1,5||Helio Castroneves||Julianne Hough,0.0
+5,1,5||Jane Seymour||Tony Dovolani,0.0
+5,1,5||Jennie Garth||Derek Hough,0.0
+5,1,5||Josie Maran||Alec Mazo,1.0
+5,1,5||Marie Osmond||Jonathan Roberts,0.0
+5,1,5||Mark Cuban||Kym Johnson,0.0
+5,1,5||Mel B||Maksim Chmerkoskiy,0.0
+5,1,5||Sabrina Bryan||Mark Ballas,0.0
+5,1,5||Wayne Newton||Cheryl Burke,0.0
+5,2,5||Albert Reed||Anna Trebunskaya,0.9305
+5,2,5||Cameron Mathison||Edyta Sliwinska,0.0
+5,2,5||Floyd Mayweather Jr.||Karina Smirnoff,0.0
+5,2,5||Helio Castroneves||Julianne Hough,0.0
+5,2,5||Jane Seymour||Tony Dovolani,0.0
+5,2,5||Jennie Garth||Derek Hough,0.0
+5,2,5||Marie Osmond||Jonathan Roberts,0.0
+5,2,5||Mark Cuban||Kym Johnson,0.022
+5,2,5||Mel B||Maksim Chmerkoskiy,0.0
+5,2,5||Sabrina Bryan||Mark Ballas,0.0
+5,2,5||Wayne Newton||Cheryl Burke,0.0475
+5,3,5||Cameron Mathison||Edyta Sliwinska,0.0
+5,3,5||Floyd Mayweather Jr.||Karina Smirnoff,0.0
+5,3,5||Helio Castroneves||Julianne Hough,0.0
+5,3,5||Jane Seymour||Tony Dovolani,0.0
+5,3,5||Jennie Garth||Derek Hough,0.0
+5,3,5||Marie Osmond||Jonathan Roberts,0.0
+5,3,5||Mark Cuban||Kym Johnson,0.0
+5,3,5||Mel B||Maksim Chmerkoskiy,0.0
+5,3,5||Sabrina Bryan||Mark Ballas,0.0
+5,3,5||Wayne Newton||Cheryl Burke,1.0
+5,4,5||Cameron Mathison||Edyta Sliwinska,0.0
+5,4,5||Floyd Mayweather Jr.||Karina Smirnoff,0.9805
+5,4,5||Helio Castroneves||Julianne Hough,0.0
+5,4,5||Jane Seymour||Tony Dovolani,0.0
+5,4,5||Jennie Garth||Derek Hough,0.0
+5,4,5||Marie Osmond||Jonathan Roberts,0.0
+5,4,5||Mark Cuban||Kym Johnson,0.0195
+5,4,5||Mel B||Maksim Chmerkoskiy,0.0
+5,4,5||Sabrina Bryan||Mark Ballas,0.0
+5,5,5||Cameron Mathison||Edyta Sliwinska,0.0
+5,5,5||Helio Castroneves||Julianne Hough,0.0
+5,5,5||Jane Seymour||Tony Dovolani,0.0
+5,5,5||Jennie Garth||Derek Hough,0.0
+5,5,5||Marie Osmond||Jonathan Roberts,0.0
+5,5,5||Mark Cuban||Kym Johnson,1.0
+5,5,5||Mel B||Maksim Chmerkoskiy,0.0
+5,5,5||Sabrina Bryan||Mark Ballas,0.0
+5,6,5||Cameron Mathison||Edyta Sliwinska,0.0
+5,6,5||Helio Castroneves||Julianne Hough,0.0
+5,6,5||Jane Seymour||Tony Dovolani,0.164
+5,6,5||Jennie Garth||Derek Hough,0.0
+5,6,5||Marie Osmond||Jonathan Roberts,0.101
+5,6,5||Mel B||Maksim Chmerkoskiy,0.0
+5,6,5||Sabrina Bryan||Mark Ballas,0.735
+5,7,5||Cameron Mathison||Edyta Sliwinska,0.0
+5,7,5||Helio Castroneves||Julianne Hough,0.0
+5,7,5||Jane Seymour||Tony Dovolani,1.0
+5,7,5||Jennie Garth||Derek Hough,0.0
+5,7,5||Marie Osmond||Jonathan Roberts,0.0
+5,7,5||Mel B||Maksim Chmerkoskiy,0.0
+5,8,5||Cameron Mathison||Edyta Sliwinska,0.8555
+5,8,5||Helio Castroneves||Julianne Hough,0.0
+5,8,5||Jennie Garth||Derek Hough,0.0385
+5,8,5||Marie Osmond||Jonathan Roberts,0.106
+5,8,5||Mel B||Maksim Chmerkoskiy,0.0
+5,9,5||Helio Castroneves||Julianne Hough,0.0
+5,9,5||Jennie Garth||Derek Hough,0.8475
+5,9,5||Marie Osmond||Jonathan Roberts,0.1525
+5,9,5||Mel B||Maksim Chmerkoskiy,0.0
+6,2,6||Adam Carolla||Julianne Hough,0.0
+6,2,6||Cristian de la Fuente||Cheryl Burke,0.0
+6,2,6||Jason Taylor||Edyta Sliwinska,0.0
+6,2,6||Kristi Yamaguchi||Mark Ballas,0.0
+6,2,6||Mario||Karina Smirnoff,0.0
+6,2,6||Marissa Jaret Winokur||Tony Dovolani,0.0
+6,2,6||Marlee Matlin||Fabian Sanchez,0.0
+6,2,6||Monica Seles||Jonathan Roberts,1.0
+6,2,6||Penn Jillette||Kym Johnson,1.0
+6,2,6||Priscilla Presley||Louis van Amstel,0.0
+6,2,6||Shannon Elizabeth||Derek Hough,0.0
+6,2,6||Steve Guttenberg||Anna Trebunskaya,0.0
+6,3,6||Adam Carolla||Julianne Hough,0.0
+6,3,6||Cristian de la Fuente||Cheryl Burke,0.0
+6,3,6||Jason Taylor||Edyta Sliwinska,0.0
+6,3,6||Kristi Yamaguchi||Mark Ballas,0.0
+6,3,6||Mario||Karina Smirnoff,0.0
+6,3,6||Marissa Jaret Winokur||Tony Dovolani,0.03
+6,3,6||Marlee Matlin||Fabian Sanchez,0.0
+6,3,6||Priscilla Presley||Louis van Amstel,0.0
+6,3,6||Shannon Elizabeth||Derek Hough,0.0
+6,3,6||Steve Guttenberg||Anna Trebunskaya,0.97
+6,4,6||Adam Carolla||Julianne Hough,1.0
+6,4,6||Cristian de la Fuente||Cheryl Burke,0.0
+6,4,6||Jason Taylor||Edyta Sliwinska,0.0
+6,4,6||Kristi Yamaguchi||Mark Ballas,0.0
+6,4,6||Mario||Karina Smirnoff,0.0
+6,4,6||Marissa Jaret Winokur||Tony Dovolani,0.0
+6,4,6||Marlee Matlin||Fabian Sanchez,0.0
+6,4,6||Priscilla Presley||Louis van Amstel,0.0
+6,4,6||Shannon Elizabeth||Derek Hough,0.0
+6,5,6||Cristian de la Fuente||Cheryl Burke,0.0
+6,5,6||Jason Taylor||Edyta Sliwinska,0.0
+6,5,6||Kristi Yamaguchi||Mark Ballas,0.0
+6,5,6||Mario||Karina Smirnoff,0.0
+6,5,6||Marissa Jaret Winokur||Tony Dovolani,0.0
+6,5,6||Marlee Matlin||Fabian Sanchez,0.0
+6,5,6||Priscilla Presley||Louis van Amstel,1.0
+6,5,6||Shannon Elizabeth||Derek Hough,0.0
+6,6,6||Cristian de la Fuente||Cheryl Burke,0.0
+6,6,6||Jason Taylor||Edyta Sliwinska,0.0
+6,6,6||Kristi Yamaguchi||Mark Ballas,0.0
+6,6,6||Mario||Karina Smirnoff,0.0
+6,6,6||Marissa Jaret Winokur||Tony Dovolani,0.0
+6,6,6||Marlee Matlin||Fabian Sanchez,1.0
+6,6,6||Shannon Elizabeth||Derek Hough,0.0
+6,7,6||Cristian de la Fuente||Cheryl Burke,0.1905
+6,7,6||Jason Taylor||Edyta Sliwinska,0.0
+6,7,6||Kristi Yamaguchi||Mark Ballas,0.0
+6,7,6||Mario||Karina Smirnoff,0.0
+6,7,6||Marissa Jaret Winokur||Tony Dovolani,0.0
+6,7,6||Shannon Elizabeth||Derek Hough,0.8095
+6,8,6||Cristian de la Fuente||Cheryl Burke,0.0
+6,8,6||Jason Taylor||Edyta Sliwinska,0.0375
+6,8,6||Kristi Yamaguchi||Mark Ballas,0.0
+6,8,6||Mario||Karina Smirnoff,0.8065
+6,8,6||Marissa Jaret Winokur||Tony Dovolani,0.156
+6,9,6||Cristian de la Fuente||Cheryl Burke,0.0
+6,9,6||Jason Taylor||Edyta Sliwinska,0.0
+6,9,6||Kristi Yamaguchi||Mark Ballas,0.0
+6,9,6||Marissa Jaret Winokur||Tony Dovolani,1.0
+7,1,7||Brooke Burke||Derek Hough,0.0
+7,1,7||Cloris Leachman||Corky Ballas,0.0555
+7,1,7||Cody Linley||Julianne Hough,0.0
+7,1,7||Jeffrey Ross||Edyta Sliwinska,1.0
+7,1,7||Kim Kardashian||Mark Ballas,0.0
+7,1,7||Lance Bass||Lacey Schwimmer,0.0
+7,1,7||Maurice Greene||Cheryl Burke,0.0
+7,1,7||Misty May-Treanor||Maksim Chmerkoskiy,0.0
+7,1,7||Rocco DiSpirito||Karina Smirnoff,0.0245
+7,1,7||Susan Lucci||Tony Dovolani,0.0
+7,1,7||Ted McGinley||Inna Brayer,0.92
+7,1,7||Toni Braxton||Alec Mazo,0.0
+7,1,7||Warren Sapp||Kym Johnson,0.0
+7,2,7||Brooke Burke||Derek Hough,0.0
+7,2,7||Cloris Leachman||Corky Ballas,0.0405
+7,2,7||Cody Linley||Julianne Hough,0.0
+7,2,7||Kim Kardashian||Mark Ballas,0.9415
+7,2,7||Lance Bass||Lacey Schwimmer,0.0
+7,2,7||Maurice Greene||Cheryl Burke,0.0
+7,2,7||Misty May-Treanor||Maksim Chmerkoskiy,0.0
+7,2,7||Rocco DiSpirito||Karina Smirnoff,0.018
+7,2,7||Susan Lucci||Tony Dovolani,0.0
+7,2,7||Toni Braxton||Alec Mazo,0.0
+7,2,7||Warren Sapp||Kym Johnson,0.0
+7,4,7||Brooke Burke||Derek Hough,0.0
+7,4,7||Cloris Leachman||Corky Ballas,0.0
+7,4,7||Cody Linley||Julianne Hough,0.0
+7,4,7||Lance Bass||Lacey Schwimmer,0.0
+7,4,7||Maurice Greene||Cheryl Burke,0.0
+7,4,7||Rocco DiSpirito||Karina Smirnoff,1.0
+7,4,7||Susan Lucci||Tony Dovolani,0.0
+7,4,7||Toni Braxton||Alec Mazo,0.0
+7,4,7||Warren Sapp||Kym Johnson,0.0
+7,5,7||Brooke Burke||Derek Hough,0.0
+7,5,7||Cloris Leachman||Corky Ballas,0.0405
+7,5,7||Cody Linley||Julianne Hough,0.0
+7,5,7||Lance Bass||Lacey Schwimmer,0.0395
+7,5,7||Maurice Greene||Cheryl Burke,0.0
+7,5,7||Susan Lucci||Tony Dovolani,0.0
+7,5,7||Toni Braxton||Alec Mazo,0.92
+7,5,7||Warren Sapp||Kym Johnson,0.0
+7,6,7||Brooke Burke||Derek Hough,0.0
+7,6,7||Cloris Leachman||Corky Ballas,1.0
+7,6,7||Cody Linley||Julianne Hough,0.0
+7,6,7||Lance Bass||Lacey Schwimmer,0.0
+7,6,7||Maurice Greene||Cheryl Burke,0.0
+7,6,7||Susan Lucci||Tony Dovolani,0.0
+7,6,7||Warren Sapp||Kym Johnson,0.0
+7,7,7||Brooke Burke||Derek Hough,0.0
+7,7,7||Cody Linley||Julianne Hough,0.1415
+7,7,7||Lance Bass||Lacey Schwimmer,0.0
+7,7,7||Maurice Greene||Cheryl Burke,0.0
+7,7,7||Susan Lucci||Tony Dovolani,0.599
+7,7,7||Warren Sapp||Kym Johnson,0.2595
+7,8,7||Brooke Burke||Derek Hough,0.0
+7,8,7||Cody Linley||Julianne Hough,0.0
+7,8,7||Lance Bass||Lacey Schwimmer,0.0
+7,8,7||Maurice Greene||Cheryl Burke,1.0
+7,8,7||Warren Sapp||Kym Johnson,0.0
+7,9,7||Brooke Burke||Derek Hough,0.0
+7,9,7||Cody Linley||Julianne Hough,1.0
+7,9,7||Lance Bass||Lacey Schwimmer,0.0
+7,9,7||Warren Sapp||Kym Johnson,0.0
+8,2,8||Belinda Carlisle||Jonathan Roberts,1.0
+8,2,8||Chuck Wicks||Julianne Hough,0.0
+8,2,8||David Alan Grier||Kym Johnson,0.0
+8,2,8||Denise Richards||Maksim Chmerkoskiy,0.0
+8,2,8||Gilles Marini||Cheryl Burke,0.0
+8,2,8||Holly Madison||Dmitry Chaplin,0.0
+8,2,8||Lawrence Taylor||Edyta Sliwinska,0.0
+8,2,8||Lil' Kim||Derek Hough,0.0
+8,2,8||Melissa Rycroft||Tony Dovolani,0.0
+8,2,8||Shawn Johnson||Mark Ballas,0.0
+8,2,8||Steve Wozniak||Karina Smirnoff,0.0
+8,2,8||Steve-O||Lacey Schwimmer,0.0
+8,2,8||Ty Murray||Chelsie Hightower,0.0
+8,3,8||Chuck Wicks||Julianne Hough,0.0
+8,3,8||David Alan Grier||Kym Johnson,0.0
+8,3,8||Denise Richards||Maksim Chmerkoskiy,0.9295
+8,3,8||Gilles Marini||Cheryl Burke,0.0
+8,3,8||Holly Madison||Dmitry Chaplin,0.0
+8,3,8||Lawrence Taylor||Edyta Sliwinska,0.0
+8,3,8||Lil' Kim||Derek Hough,0.0
+8,3,8||Melissa Rycroft||Tony Dovolani,0.0
+8,3,8||Shawn Johnson||Mark Ballas,0.0
+8,3,8||Steve Wozniak||Karina Smirnoff,0.063
+8,3,8||Steve-O||Lacey Schwimmer,0.0075
+8,3,8||Ty Murray||Chelsie Hightower,0.0
+8,4,8||Chuck Wicks||Julianne Hough,0.0
+8,4,8||David Alan Grier||Kym Johnson,0.0
+8,4,8||Gilles Marini||Cheryl Burke,0.0
+8,4,8||Holly Madison||Dmitry Chaplin,0.9885
+8,4,8||Lawrence Taylor||Edyta Sliwinska,0.0
+8,4,8||Lil' Kim||Derek Hough,0.0
+8,4,8||Melissa Rycroft||Tony Dovolani,0.0
+8,4,8||Shawn Johnson||Mark Ballas,0.0
+8,4,8||Steve Wozniak||Karina Smirnoff,1.0
+8,4,8||Steve-O||Lacey Schwimmer,0.0115
+8,4,8||Ty Murray||Chelsie Hightower,0.0
+8,5,8||Chuck Wicks||Julianne Hough,0.0
+8,5,8||David Alan Grier||Kym Johnson,0.7625
+8,5,8||Gilles Marini||Cheryl Burke,0.0
+8,5,8||Lawrence Taylor||Edyta Sliwinska,0.0685
+8,5,8||Lil' Kim||Derek Hough,0.0
+8,5,8||Melissa Rycroft||Tony Dovolani,0.0
+8,5,8||Shawn Johnson||Mark Ballas,0.0
+8,5,8||Steve-O||Lacey Schwimmer,0.1505
+8,5,8||Ty Murray||Chelsie Hightower,0.0185
+8,6,8||Chuck Wicks||Julianne Hough,0.0
+8,6,8||Gilles Marini||Cheryl Burke,0.0
+8,6,8||Lawrence Taylor||Edyta Sliwinska,0.0
+8,6,8||Lil' Kim||Derek Hough,0.0
+8,6,8||Melissa Rycroft||Tony Dovolani,0.0
+8,6,8||Shawn Johnson||Mark Ballas,0.0
+8,6,8||Steve-O||Lacey Schwimmer,1.0
+8,6,8||Ty Murray||Chelsie Hightower,0.0
+8,7,8||Chuck Wicks||Julianne Hough,0.0
+8,7,8||Gilles Marini||Cheryl Burke,0.0
+8,7,8||Lawrence Taylor||Edyta Sliwinska,1.0
+8,7,8||Lil' Kim||Derek Hough,0.0
+8,7,8||Melissa Rycroft||Tony Dovolani,0.0
+8,7,8||Shawn Johnson||Mark Ballas,0.0
+8,7,8||Ty Murray||Chelsie Hightower,0.0
+8,8,8||Chuck Wicks||Julianne Hough,0.7745
+8,8,8||Gilles Marini||Cheryl Burke,0.0
+8,8,8||Lil' Kim||Derek Hough,0.0
+8,8,8||Melissa Rycroft||Tony Dovolani,0.2255
+8,8,8||Shawn Johnson||Mark Ballas,0.0
+8,8,8||Ty Murray||Chelsie Hightower,0.0
+8,9,8||Gilles Marini||Cheryl Burke,0.0
+8,9,8||Lil' Kim||Derek Hough,0.6275
+8,9,8||Melissa Rycroft||Tony Dovolani,0.0
+8,9,8||Shawn Johnson||Mark Ballas,0.0
+8,9,8||Ty Murray||Chelsie Hightower,0.3725
+8,10,8||Gilles Marini||Cheryl Burke,0.0
+8,10,8||Melissa Rycroft||Tony Dovolani,0.0
+8,10,8||Shawn Johnson||Mark Ballas,0.0
+8,10,8||Ty Murray||Chelsie Hightower,1.0
+9,1,9||Aaron Carter||Karina Smirnoff,0.0
+9,1,9||Ashley Hamiliton||Edyta Sliwinska,1.0
+9,1,9||Chuck Liddell||Anna Trebunskaya,0.0
+9,1,9||Debi Mazar||Maksim Chmerkoskiy,0.0
+9,1,9||Donny Osmond||Kym Johnson,0.0
+9,1,9||Joanna Krupa||Derek Hough,0.0
+9,1,9||Kathy Ireland||Tony Dovolani,0.0
+9,1,9||Kelly Osbourne||Louis van Amstel,0.0
+9,1,9||Louie Vito||Chelsie Hightower,0.0
+9,1,9||Macy Gray||Jonathan Roberts,1.0
+9,1,9||Mark Dacascos||Lacey Schwimmer,0.0
+9,1,9||Melissa Joan Hart||Mark Ballas,0.0
+9,1,9||Michael Irvin||Anna Demidova,0.0
+9,1,9||Mya||Dmitry Chaplin,0.0
+9,1,9||Natalie Coughlin||Alec Mazo,0.0
+9,1,9||Tom DeLay||Cheryl Burke,0.0
+9,2,9||Aaron Carter||Karina Smirnoff,0.0
+9,2,9||Chuck Liddell||Anna Trebunskaya,0.0
+9,2,9||Debi Mazar||Maksim Chmerkoskiy,0.0
+9,2,9||Donny Osmond||Kym Johnson,0.0
+9,2,9||Joanna Krupa||Derek Hough,0.0
+9,2,9||Kathy Ireland||Tony Dovolani,1.0
+9,2,9||Kelly Osbourne||Louis van Amstel,0.0
+9,2,9||Louie Vito||Chelsie Hightower,0.0
+9,2,9||Mark Dacascos||Lacey Schwimmer,0.0
+9,2,9||Melissa Joan Hart||Mark Ballas,0.0
+9,2,9||Michael Irvin||Anna Demidova,0.0
+9,2,9||Mya||Dmitry Chaplin,0.0
+9,2,9||Natalie Coughlin||Alec Mazo,0.0
+9,2,9||Tom DeLay||Cheryl Burke,0.0
+9,3,9||Aaron Carter||Karina Smirnoff,0.0
+9,3,9||Chuck Liddell||Anna Trebunskaya,0.0
+9,3,9||Debi Mazar||Maksim Chmerkoskiy,0.911
+9,3,9||Donny Osmond||Kym Johnson,0.0
+9,3,9||Joanna Krupa||Derek Hough,0.0
+9,3,9||Kelly Osbourne||Louis van Amstel,0.0
+9,3,9||Louie Vito||Chelsie Hightower,0.0
+9,3,9||Mark Dacascos||Lacey Schwimmer,0.0
+9,3,9||Melissa Joan Hart||Mark Ballas,0.0
+9,3,9||Michael Irvin||Anna Demidova,0.055
+9,3,9||Mya||Dmitry Chaplin,0.0
+9,3,9||Natalie Coughlin||Alec Mazo,0.0
+9,3,9||Tom DeLay||Cheryl Burke,0.034
+9,4,9||Aaron Carter||Karina Smirnoff,0.0
+9,4,9||Chuck Liddell||Anna Trebunskaya,0.9315
+9,4,9||Donny Osmond||Kym Johnson,0.0
+9,4,9||Joanna Krupa||Derek Hough,0.0
+9,4,9||Kelly Osbourne||Louis van Amstel,0.0
+9,4,9||Louie Vito||Chelsie Hightower,0.03
+9,4,9||Mark Dacascos||Lacey Schwimmer,0.0
+9,4,9||Melissa Joan Hart||Mark Ballas,0.0
+9,4,9||Michael Irvin||Anna Demidova,0.0385
+9,4,9||Mya||Dmitry Chaplin,0.0
+9,4,9||Natalie Coughlin||Alec Mazo,0.0
+9,5,9||Aaron Carter||Karina Smirnoff,0.0
+9,5,9||Donny Osmond||Kym Johnson,0.0
+9,5,9||Joanna Krupa||Derek Hough,0.0
+9,5,9||Kelly Osbourne||Louis van Amstel,0.0
+9,5,9||Louie Vito||Chelsie Hightower,0.0
+9,5,9||Mark Dacascos||Lacey Schwimmer,0.0
+9,5,9||Melissa Joan Hart||Mark Ballas,0.0
+9,5,9||Michael Irvin||Anna Demidova,0.0335
+9,5,9||Mya||Dmitry Chaplin,0.0
+9,5,9||Natalie Coughlin||Alec Mazo,0.9665
+9,6,9||Aaron Carter||Karina Smirnoff,0.0
+9,6,9||Donny Osmond||Kym Johnson,0.0
+9,6,9||Joanna Krupa||Derek Hough,0.0
+9,6,9||Kelly Osbourne||Louis van Amstel,0.0
+9,6,9||Louie Vito||Chelsie Hightower,0.9315
+9,6,9||Mark Dacascos||Lacey Schwimmer,0.0
+9,6,9||Melissa Joan Hart||Mark Ballas,0.9295
+9,6,9||Michael Irvin||Anna Demidova,0.139
+9,6,9||Mya||Dmitry Chaplin,0.0
+9,7,9||Aaron Carter||Karina Smirnoff,0.0
+9,7,9||Donny Osmond||Kym Johnson,0.0
+9,7,9||Joanna Krupa||Derek Hough,0.0
+9,7,9||Kelly Osbourne||Louis van Amstel,0.0
+9,7,9||Mark Dacascos||Lacey Schwimmer,1.0
+9,7,9||Michael Irvin||Anna Demidova,1.0
+9,7,9||Mya||Dmitry Chaplin,0.0
+9,8,9||Aaron Carter||Karina Smirnoff,1.0
+9,8,9||Donny Osmond||Kym Johnson,0.0
+9,8,9||Joanna Krupa||Derek Hough,0.0
+9,8,9||Kelly Osbourne||Louis van Amstel,0.0
+9,8,9||Mya||Dmitry Chaplin,0.0
+9,9,9||Donny Osmond||Kym Johnson,0.6855
+9,9,9||Joanna Krupa||Derek Hough,0.0
+9,9,9||Kelly Osbourne||Louis van Amstel,0.3145
+9,9,9||Mya||Dmitry Chaplin,0.0
+10,2,10||Aiden Turner||Edyta Sliwinska,0.0
+10,2,10||Buzz Aldrin||Ashly DelGrosso,0.0
+10,2,10||Chad Ochocinco||Cheryl Burke,0.0
+10,2,10||Erin Andrews||Maksim Chmerkoskiy,0.0
+10,2,10||Evan Lysacek||Anna Trebunskaya,0.0
+10,2,10||Jake Pavelka||Chelsie Hightower,0.0
+10,2,10||Kate Gosselin||Tony Dovolani,0.0
+10,2,10||Nicole Scherzinger||Derek Hough,0.0
+10,2,10||Niecy Nash||Louis van Amstel,0.0
+10,2,10||Pamela Anderson||Damian Whitewood,0.0
+10,2,10||Shannen Doherty||Mark Ballas,1.0
+10,3,10||Aiden Turner||Edyta Sliwinska,0.0
+10,3,10||Buzz Aldrin||Ashly DelGrosso,1.0
+10,3,10||Chad Ochocinco||Cheryl Burke,0.0
+10,3,10||Erin Andrews||Maksim Chmerkoskiy,0.0
+10,3,10||Evan Lysacek||Anna Trebunskaya,0.0
+10,3,10||Jake Pavelka||Chelsie Hightower,0.0
+10,3,10||Kate Gosselin||Tony Dovolani,0.0
+10,3,10||Nicole Scherzinger||Derek Hough,0.0
+10,3,10||Niecy Nash||Louis van Amstel,0.0
+10,3,10||Pamela Anderson||Damian Whitewood,0.0
+10,4,10||Aiden Turner||Edyta Sliwinska,0.9915
+10,4,10||Chad Ochocinco||Cheryl Burke,0.0
+10,4,10||Erin Andrews||Maksim Chmerkoskiy,0.0
+10,4,10||Evan Lysacek||Anna Trebunskaya,0.0
+10,4,10||Jake Pavelka||Chelsie Hightower,0.0
+10,4,10||Kate Gosselin||Tony Dovolani,0.0085
+10,4,10||Nicole Scherzinger||Derek Hough,0.0
+10,4,10||Niecy Nash||Louis van Amstel,0.0
+10,4,10||Pamela Anderson||Damian Whitewood,0.0
+10,5,10||Chad Ochocinco||Cheryl Burke,0.0
+10,5,10||Erin Andrews||Maksim Chmerkoskiy,0.0
+10,5,10||Evan Lysacek||Anna Trebunskaya,0.0
+10,5,10||Jake Pavelka||Chelsie Hightower,0.0
+10,5,10||Kate Gosselin||Tony Dovolani,1.0
+10,5,10||Nicole Scherzinger||Derek Hough,0.0
+10,5,10||Niecy Nash||Louis van Amstel,0.0
+10,5,10||Pamela Anderson||Damian Whitewood,0.0
+10,6,10||Chad Ochocinco||Cheryl Burke,0.0
+10,6,10||Erin Andrews||Maksim Chmerkoskiy,0.0
+10,6,10||Evan Lysacek||Anna Trebunskaya,0.0
+10,6,10||Jake Pavelka||Chelsie Hightower,1.0
+10,6,10||Nicole Scherzinger||Derek Hough,0.0
+10,6,10||Niecy Nash||Louis van Amstel,0.0
+10,6,10||Pamela Anderson||Damian Whitewood,0.0
+10,7,10||Chad Ochocinco||Cheryl Burke,0.0
+10,7,10||Erin Andrews||Maksim Chmerkoskiy,0.0
+10,7,10||Evan Lysacek||Anna Trebunskaya,0.0
+10,7,10||Nicole Scherzinger||Derek Hough,0.0
+10,7,10||Niecy Nash||Louis van Amstel,0.0705
+10,7,10||Pamela Anderson||Damian Whitewood,0.9295
+10,8,10||Chad Ochocinco||Cheryl Burke,0.0
+10,8,10||Erin Andrews||Maksim Chmerkoskiy,0.0
+10,8,10||Evan Lysacek||Anna Trebunskaya,0.0
+10,8,10||Nicole Scherzinger||Derek Hough,0.0
+10,8,10||Niecy Nash||Louis van Amstel,1.0
+10,9,10||Chad Ochocinco||Cheryl Burke,1.0
+10,9,10||Erin Andrews||Maksim Chmerkoskiy,0.0
+10,9,10||Evan Lysacek||Anna Trebunskaya,0.0
+10,9,10||Nicole Scherzinger||Derek Hough,0.0
+11,1,11||Audrina Patridge||Tony Dovolani,0.0
+11,1,11||Brandy||Maksim Chmerkoskiy,0.0
+11,1,11||Bristol Palin||Mark Ballas,0.0
+11,1,11||David Hasselhoff||Kym Johnson,1.0
+11,1,11||Florence Henderson||Corky Ballas,0.0
+11,1,11||Jennifer Grey||Derek Hough,0.0
+11,1,11||Kurt Warner||Anna Trebunskaya,0.0
+11,1,11||Kyle Massey||Lacey Schwimmer,0.0
+11,1,11||Margaret Cho||Louis van Amstel,0.0
+11,1,11||Michael Bolton||Chelsie Hightower,0.0
+11,1,11||Rick Fox||Cheryl Burke,0.0
+11,1,11||The Situation||Karina Smirnoff,0.0
+11,2,11||Audrina Patridge||Tony Dovolani,0.0
+11,2,11||Brandy||Maksim Chmerkoskiy,0.0
+11,2,11||Bristol Palin||Mark Ballas,0.0
+11,2,11||Florence Henderson||Corky Ballas,0.0
+11,2,11||Jennifer Grey||Derek Hough,0.0
+11,2,11||Kurt Warner||Anna Trebunskaya,0.0
+11,2,11||Kyle Massey||Lacey Schwimmer,0.0
+11,2,11||Margaret Cho||Louis van Amstel,0.0
+11,2,11||Michael Bolton||Chelsie Hightower,1.0
+11,2,11||Rick Fox||Cheryl Burke,0.0
+11,2,11||The Situation||Karina Smirnoff,0.0
+11,3,11||Audrina Patridge||Tony Dovolani,0.0
+11,3,11||Brandy||Maksim Chmerkoskiy,0.0
+11,3,11||Bristol Palin||Mark Ballas,0.0
+11,3,11||Florence Henderson||Corky Ballas,0.0
+11,3,11||Jennifer Grey||Derek Hough,0.0
+11,3,11||Kurt Warner||Anna Trebunskaya,0.0
+11,3,11||Kyle Massey||Lacey Schwimmer,0.0
+11,3,11||Margaret Cho||Louis van Amstel,1.0
+11,3,11||Rick Fox||Cheryl Burke,0.0
+11,3,11||The Situation||Karina Smirnoff,0.0
+11,4,11||Audrina Patridge||Tony Dovolani,0.0
+11,4,11||Brandy||Maksim Chmerkoskiy,0.0
+11,4,11||Bristol Palin||Mark Ballas,0.0
+11,4,11||Florence Henderson||Corky Ballas,0.0
+11,4,11||Jennifer Grey||Derek Hough,0.0
+11,4,11||Kurt Warner||Anna Trebunskaya,0.0
+11,4,11||Kyle Massey||Lacey Schwimmer,0.0
+11,4,11||Rick Fox||Cheryl Burke,0.0
+11,4,11||The Situation||Karina Smirnoff,1.0
+11,5,11||Audrina Patridge||Tony Dovolani,0.0
+11,5,11||Brandy||Maksim Chmerkoskiy,0.0
+11,5,11||Bristol Palin||Mark Ballas,0.1495
+11,5,11||Florence Henderson||Corky Ballas,0.811
+11,5,11||Jennifer Grey||Derek Hough,0.0
+11,5,11||Kurt Warner||Anna Trebunskaya,0.0
+11,5,11||Kyle Massey||Lacey Schwimmer,0.0395
+11,5,11||Rick Fox||Cheryl Burke,0.0
+11,6,11||Audrina Patridge||Tony Dovolani,0.3395
+11,6,11||Brandy||Maksim Chmerkoskiy,0.0
+11,6,11||Bristol Palin||Mark Ballas,0.077
+11,6,11||Jennifer Grey||Derek Hough,0.039
+11,6,11||Kurt Warner||Anna Trebunskaya,0.513
+11,6,11||Kyle Massey||Lacey Schwimmer,0.014
+11,6,11||Rick Fox||Cheryl Burke,0.0175
+11,7,11||Brandy||Maksim Chmerkoskiy,0.0
+11,7,11||Bristol Palin||Mark Ballas,0.1055
+11,7,11||Jennifer Grey||Derek Hough,0.0
+11,7,11||Kurt Warner||Anna Trebunskaya,0.0
+11,7,11||Kyle Massey||Lacey Schwimmer,0.049
+11,7,11||Rick Fox||Cheryl Burke,0.8455
+11,8,11||Brandy||Maksim Chmerkoskiy,0.0
+11,8,11||Bristol Palin||Mark Ballas,0.064
+11,8,11||Jennifer Grey||Derek Hough,0.0
+11,8,11||Kurt Warner||Anna Trebunskaya,0.936
+11,8,11||Kyle Massey||Lacey Schwimmer,0.0
+11,9,11||Brandy||Maksim Chmerkoskiy,0.6765
+11,9,11||Bristol Palin||Mark Ballas,0.3235
+11,9,11||Jennifer Grey||Derek Hough,0.0
+11,9,11||Kyle Massey||Lacey Schwimmer,0.0
+12,2,12||Chelsea Kane||Mark Ballas,0.0
+12,2,12||Chris Jericho||Cheryl Burke,0.0
+12,2,12||Hines Ward||Kym Johnson,0.0
+12,2,12||Kendra Wilkinson||Louis van Amstel,0.0
+12,2,12||Kirstie Alley||Maksim Chmerkoskiy,0.0
+12,2,12||Mike Catherwood||Lacey Schwimmer,1.0
+12,2,12||Petra Nemcova||Dmitry Chaplin,0.0
+12,2,12||Ralph Macchio||Karina Smirnoff,0.0
+12,2,12||Romeo||Chelsie Hightower,0.0
+12,2,12||Sugar Ray Leonard||Anna Trebunskaya,0.0
+12,2,12||Wendy Williams||Tony Dovolani,0.0
+12,3,12||Chelsea Kane||Mark Ballas,0.0
+12,3,12||Chris Jericho||Cheryl Burke,0.0
+12,3,12||Hines Ward||Kym Johnson,0.0
+12,3,12||Kendra Wilkinson||Louis van Amstel,0.0
+12,3,12||Kirstie Alley||Maksim Chmerkoskiy,0.0
+12,3,12||Petra Nemcova||Dmitry Chaplin,0.0
+12,3,12||Ralph Macchio||Karina Smirnoff,0.0
+12,3,12||Romeo||Chelsie Hightower,0.0
+12,3,12||Sugar Ray Leonard||Anna Trebunskaya,0.0
+12,3,12||Wendy Williams||Tony Dovolani,1.0
+12,4,12||Chelsea Kane||Mark Ballas,0.0
+12,4,12||Chris Jericho||Cheryl Burke,0.0
+12,4,12||Hines Ward||Kym Johnson,0.0
+12,4,12||Kendra Wilkinson||Louis van Amstel,0.0775
+12,4,12||Kirstie Alley||Maksim Chmerkoskiy,0.0
+12,4,12||Petra Nemcova||Dmitry Chaplin,0.0
+12,4,12||Ralph Macchio||Karina Smirnoff,0.0
+12,4,12||Romeo||Chelsie Hightower,0.0
+12,4,12||Sugar Ray Leonard||Anna Trebunskaya,0.9225
+12,5,12||Chelsea Kane||Mark Ballas,0.0
+12,5,12||Chris Jericho||Cheryl Burke,0.0
+12,5,12||Hines Ward||Kym Johnson,0.0
+12,5,12||Kendra Wilkinson||Louis van Amstel,0.0
+12,5,12||Kirstie Alley||Maksim Chmerkoskiy,0.0
+12,5,12||Petra Nemcova||Dmitry Chaplin,1.0
+12,5,12||Ralph Macchio||Karina Smirnoff,0.0
+12,5,12||Romeo||Chelsie Hightower,0.0
+12,6,12||Chelsea Kane||Mark Ballas,0.0
+12,6,12||Chris Jericho||Cheryl Burke,1.0
+12,6,12||Hines Ward||Kym Johnson,0.0
+12,6,12||Kendra Wilkinson||Louis van Amstel,0.0
+12,6,12||Kirstie Alley||Maksim Chmerkoskiy,0.0
+12,6,12||Ralph Macchio||Karina Smirnoff,0.0
+12,6,12||Romeo||Chelsie Hightower,0.0
+12,7,12||Chelsea Kane||Mark Ballas,0.0
+12,7,12||Hines Ward||Kym Johnson,0.0
+12,7,12||Kendra Wilkinson||Louis van Amstel,0.9495
+12,7,12||Kirstie Alley||Maksim Chmerkoskiy,0.0245
+12,7,12||Ralph Macchio||Karina Smirnoff,0.0
+12,7,12||Romeo||Chelsie Hightower,0.026
+12,8,12||Chelsea Kane||Mark Ballas,0.0
+12,8,12||Hines Ward||Kym Johnson,0.0
+12,8,12||Kirstie Alley||Maksim Chmerkoskiy,0.0
+12,8,12||Ralph Macchio||Karina Smirnoff,0.3475
+12,8,12||Romeo||Chelsie Hightower,0.6525
+12,9,12||Chelsea Kane||Mark Ballas,0.0
+12,9,12||Hines Ward||Kym Johnson,0.0
+12,9,12||Kirstie Alley||Maksim Chmerkoskiy,0.0
+12,9,12||Ralph Macchio||Karina Smirnoff,1.0
+13,1,13||Carson Kressley||Anna Trebunskaya,0.0
+13,1,13||Chaz Bono||Lacey Schwimmer,0.0
+13,1,13||Chynna Phillips||Tony Dovolani,0.0
+13,1,13||David Arquette||Kym Johnson,0.0
+13,1,13||Elisabetta Canalis||Valentin Chmerkovskiy,0.0
+13,1,13||Hope Solo||Maksim Chmerkoskiy,0.0
+13,1,13||J.R. Martinez||Karina Smirnoff,0.0
+13,1,13||Kristin Cavallari||Mark Ballas,0.0
+13,1,13||Metta World Peace (Ron)||Peta Murgatroyd,1.0
+13,1,13||Nancy Grace||Tristan MacManus,0.0
+13,1,13||Ricki Lake||Derek Hough,0.0
+13,1,13||Rob Kardashian||Cheryl Burke,0.0
+13,2,13||Carson Kressley||Anna Trebunskaya,0.025
+13,2,13||Chaz Bono||Lacey Schwimmer,0.031
+13,2,13||Chynna Phillips||Tony Dovolani,0.0
+13,2,13||David Arquette||Kym Johnson,0.02
+13,2,13||Elisabetta Canalis||Valentin Chmerkovskiy,0.917
+13,2,13||Hope Solo||Maksim Chmerkoskiy,0.007
+13,2,13||J.R. Martinez||Karina Smirnoff,0.0
+13,2,13||Kristin Cavallari||Mark Ballas,0.0
+13,2,13||Nancy Grace||Tristan MacManus,0.0
+13,2,13||Ricki Lake||Derek Hough,0.0
+13,2,13||Rob Kardashian||Cheryl Burke,0.0
+13,3,13||Carson Kressley||Anna Trebunskaya,0.016
+13,3,13||Chaz Bono||Lacey Schwimmer,0.204
+13,3,13||Chynna Phillips||Tony Dovolani,0.0
+13,3,13||David Arquette||Kym Johnson,0.0
+13,3,13||Hope Solo||Maksim Chmerkoskiy,0.0
+13,3,13||J.R. Martinez||Karina Smirnoff,0.0
+13,3,13||Kristin Cavallari||Mark Ballas,0.6965
+13,3,13||Nancy Grace||Tristan MacManus,0.0835
+13,3,13||Ricki Lake||Derek Hough,0.0
+13,3,13||Rob Kardashian||Cheryl Burke,0.0
+13,4,13||Carson Kressley||Anna Trebunskaya,0.023
+13,4,13||Chaz Bono||Lacey Schwimmer,0.0
+13,4,13||Chynna Phillips||Tony Dovolani,0.977
+13,4,13||David Arquette||Kym Johnson,0.0
+13,4,13||Hope Solo||Maksim Chmerkoskiy,0.0
+13,4,13||J.R. Martinez||Karina Smirnoff,0.0
+13,4,13||Nancy Grace||Tristan MacManus,0.0
+13,4,13||Ricki Lake||Derek Hough,0.0
+13,4,13||Rob Kardashian||Cheryl Burke,0.0
+13,5,13||Carson Kressley||Anna Trebunskaya,1.0
+13,5,13||Chaz Bono||Lacey Schwimmer,0.0
+13,5,13||David Arquette||Kym Johnson,0.0
+13,5,13||Hope Solo||Maksim Chmerkoskiy,0.0
+13,5,13||J.R. Martinez||Karina Smirnoff,0.0
+13,5,13||Nancy Grace||Tristan MacManus,0.0
+13,5,13||Ricki Lake||Derek Hough,0.0
+13,5,13||Rob Kardashian||Cheryl Burke,0.0
+13,6,13||Chaz Bono||Lacey Schwimmer,1.0
+13,6,13||David Arquette||Kym Johnson,0.0
+13,6,13||Hope Solo||Maksim Chmerkoskiy,0.0
+13,6,13||J.R. Martinez||Karina Smirnoff,0.0
+13,6,13||Nancy Grace||Tristan MacManus,0.0
+13,6,13||Ricki Lake||Derek Hough,0.0
+13,6,13||Rob Kardashian||Cheryl Burke,0.0
+13,7,13||David Arquette||Kym Johnson,0.866
+13,7,13||Hope Solo||Maksim Chmerkoskiy,0.0
+13,7,13||J.R. Martinez||Karina Smirnoff,0.0
+13,7,13||Nancy Grace||Tristan MacManus,0.134
+13,7,13||Ricki Lake||Derek Hough,0.0
+13,7,13||Rob Kardashian||Cheryl Burke,0.0
+13,8,13||Hope Solo||Maksim Chmerkoskiy,0.0
+13,8,13||J.R. Martinez||Karina Smirnoff,0.0
+13,8,13||Nancy Grace||Tristan MacManus,1.0
+13,8,13||Ricki Lake||Derek Hough,0.0
+13,8,13||Rob Kardashian||Cheryl Burke,0.0
+13,9,13||Hope Solo||Maksim Chmerkoskiy,1.0
+13,9,13||J.R. Martinez||Karina Smirnoff,0.0
+13,9,13||Ricki Lake||Derek Hough,0.0
+13,9,13||Rob Kardashian||Cheryl Burke,0.0
+14,2,14||Donald Driver||Peta Murgatroyd,0.0
+14,2,14||Gavin DeGraw||Karina Smirnoff,0.0
+14,2,14||Gladys Knight||Tristan MacManus,0.0
+14,2,14||Jack Wagner||Anna Trebunskaya,0.0
+14,2,14||Jaleel White||Kym Johnson,0.0
+14,2,14||Katherine Jenkins||Mark Ballas,0.0
+14,2,14||Maria Menounos||Derek Hough,0.0
+14,2,14||Martina Navratilova||Tony Dovolani,1.0
+14,2,14||Melissa Gilbert||Maksim Chmerkoskiy,0.0
+14,2,14||Roshon Fegan||Chelsie Hightower,0.0
+14,2,14||Sherri Sheperd||Valentin Chmerkovskiy,0.0
+14,2,14||William Levy||Cheryl Burke,0.0
+14,3,14||Donald Driver||Peta Murgatroyd,0.0
+14,3,14||Gavin DeGraw||Karina Smirnoff,0.0
+14,3,14||Gladys Knight||Tristan MacManus,0.0
+14,3,14||Jack Wagner||Anna Trebunskaya,1.0
+14,3,14||Jaleel White||Kym Johnson,0.0
+14,3,14||Katherine Jenkins||Mark Ballas,0.0
+14,3,14||Maria Menounos||Derek Hough,0.0
+14,3,14||Melissa Gilbert||Maksim Chmerkoskiy,0.0
+14,3,14||Roshon Fegan||Chelsie Hightower,0.0
+14,3,14||Sherri Sheperd||Valentin Chmerkovskiy,0.0
+14,3,14||William Levy||Cheryl Burke,0.0
+14,4,14||Donald Driver||Peta Murgatroyd,0.0
+14,4,14||Gavin DeGraw||Karina Smirnoff,0.0
+14,4,14||Gladys Knight||Tristan MacManus,0.0155
+14,4,14||Jaleel White||Kym Johnson,0.0
+14,4,14||Katherine Jenkins||Mark Ballas,0.0
+14,4,14||Maria Menounos||Derek Hough,0.0
+14,4,14||Melissa Gilbert||Maksim Chmerkoskiy,0.0
+14,4,14||Roshon Fegan||Chelsie Hightower,0.0
+14,4,14||Sherri Sheperd||Valentin Chmerkovskiy,0.9845
+14,4,14||William Levy||Cheryl Burke,0.0
+14,5,14||Donald Driver||Peta Murgatroyd,0.0
+14,5,14||Gavin DeGraw||Karina Smirnoff,1.0
+14,5,14||Gladys Knight||Tristan MacManus,0.0
+14,5,14||Jaleel White||Kym Johnson,0.0
+14,5,14||Katherine Jenkins||Mark Ballas,0.0
+14,5,14||Maria Menounos||Derek Hough,0.0
+14,5,14||Melissa Gilbert||Maksim Chmerkoskiy,0.0
+14,5,14||Roshon Fegan||Chelsie Hightower,0.0
+14,5,14||William Levy||Cheryl Burke,0.0
+14,6,14||Donald Driver||Peta Murgatroyd,0.0
+14,6,14||Gladys Knight||Tristan MacManus,1.0
+14,6,14||Jaleel White||Kym Johnson,0.0
+14,6,14||Katherine Jenkins||Mark Ballas,0.0
+14,6,14||Maria Menounos||Derek Hough,0.0
+14,6,14||Melissa Gilbert||Maksim Chmerkoskiy,0.0
+14,6,14||Roshon Fegan||Chelsie Hightower,0.0
+14,6,14||William Levy||Cheryl Burke,0.0
+14,7,14||Donald Driver||Peta Murgatroyd,0.0
+14,7,14||Jaleel White||Kym Johnson,0.9025
+14,7,14||Katherine Jenkins||Mark Ballas,0.0
+14,7,14||Maria Menounos||Derek Hough,0.0
+14,7,14||Melissa Gilbert||Maksim Chmerkoskiy,0.0975
+14,7,14||Roshon Fegan||Chelsie Hightower,0.0
+14,7,14||William Levy||Cheryl Burke,0.0
+14,8,14||Donald Driver||Peta Murgatroyd,0.267
+14,8,14||Katherine Jenkins||Mark Ballas,0.2985
+14,8,14||Maria Menounos||Derek Hough,0.4345
+14,8,14||Melissa Gilbert||Maksim Chmerkoskiy,1.0
+14,8,14||Roshon Fegan||Chelsie Hightower,0.0
+14,8,14||William Levy||Cheryl Burke,0.0
+14,9,14||Donald Driver||Peta Murgatroyd,0.446
+14,9,14||Katherine Jenkins||Mark Ballas,0.554
+14,9,14||Maria Menounos||Derek Hough,0.0
+14,9,14||William Levy||Cheryl Burke,0.0
+15,1,15||Apolo Anton Ohno||Karina Smirnoff,0.0
+15,1,15||Bristol Palin||Mark Ballas,0.0
+15,1,15||Drew Lachey||Anna Trebunskaya,0.0
+15,1,15||Emmitt Smith||Cheryl Burke,0.0
+15,1,15||Gilles Marini||Peta Murgatroyd,0.0
+15,1,15||Helio Castroneves||Chelsie Hightower,0.0
+15,1,15||Joey Fatone||Kym Johnson,0.0
+15,1,15||Kelly Monaco||Valentin Chmerkovskiy,0.0
+15,1,15||Kirstie Alley||Maksim Chmerkoskiy,0.0
+15,1,15||Melissa Rycroft||Tony Dovolani,0.0
+15,1,15||Pamela Anderson||Tristan MacManus,1.0
+15,1,15||Sabrina Bryan||Louis van Amstel,0.0
+15,1,15||Shawn Johnson||Derek Hough,0.0
+15,2,15||Apolo Anton Ohno||Karina Smirnoff,0.0
+15,2,15||Bristol Palin||Mark Ballas,0.1215
+15,2,15||Drew Lachey||Anna Trebunskaya,0.0
+15,2,15||Emmitt Smith||Cheryl Burke,0.0
+15,2,15||Gilles Marini||Peta Murgatroyd,0.0
+15,2,15||Helio Castroneves||Chelsie Hightower,0.0
+15,2,15||Joey Fatone||Kym Johnson,0.845
+15,2,15||Kelly Monaco||Valentin Chmerkovskiy,0.0045
+15,2,15||Kirstie Alley||Maksim Chmerkoskiy,0.029
+15,2,15||Melissa Rycroft||Tony Dovolani,0.0
+15,2,15||Sabrina Bryan||Louis van Amstel,0.0
+15,2,15||Shawn Johnson||Derek Hough,0.0
+15,3,15||Apolo Anton Ohno||Karina Smirnoff,0.0
+15,3,15||Bristol Palin||Mark Ballas,0.039
+15,3,15||Drew Lachey||Anna Trebunskaya,0.9865
+15,3,15||Emmitt Smith||Cheryl Burke,0.0045
+15,3,15||Gilles Marini||Peta Murgatroyd,0.0
+15,3,15||Helio Castroneves||Chelsie Hightower,0.9565
+15,3,15||Kelly Monaco||Valentin Chmerkovskiy,0.0
+15,3,15||Kirstie Alley||Maksim Chmerkoskiy,0.0135
+15,3,15||Melissa Rycroft||Tony Dovolani,0.0
+15,3,15||Sabrina Bryan||Louis van Amstel,0.0
+15,3,15||Shawn Johnson||Derek Hough,0.0
+15,4,15||Apolo Anton Ohno||Karina Smirnoff,0.0
+15,4,15||Bristol Palin||Mark Ballas,0.954
+15,4,15||Emmitt Smith||Cheryl Burke,0.0
+15,4,15||Gilles Marini||Peta Murgatroyd,0.0
+15,4,15||Kelly Monaco||Valentin Chmerkovskiy,0.0
+15,4,15||Kirstie Alley||Maksim Chmerkoskiy,0.046
+15,4,15||Melissa Rycroft||Tony Dovolani,0.0
+15,4,15||Sabrina Bryan||Louis van Amstel,0.0
+15,4,15||Shawn Johnson||Derek Hough,0.0
+15,6,15||Apolo Anton Ohno||Karina Smirnoff,0.0
+15,6,15||Emmitt Smith||Cheryl Burke,0.1005
+15,6,15||Gilles Marini||Peta Murgatroyd,0.0645
+15,6,15||Kelly Monaco||Valentin Chmerkovskiy,0.07
+15,6,15||Kirstie Alley||Maksim Chmerkoskiy,0.064
+15,6,15||Melissa Rycroft||Tony Dovolani,0.009
+15,6,15||Sabrina Bryan||Louis van Amstel,0.65
+15,6,15||Shawn Johnson||Derek Hough,0.042
+15,8,15||Apolo Anton Ohno||Karina Smirnoff,0.0
+15,8,15||Emmitt Smith||Cheryl Burke,0.003
+15,8,15||Gilles Marini||Peta Murgatroyd,0.893
+15,8,15||Kelly Monaco||Valentin Chmerkovskiy,0.034
+15,8,15||Kirstie Alley||Maksim Chmerkoskiy,1.0
+15,8,15||Melissa Rycroft||Tony Dovolani,0.0
+15,8,15||Shawn Johnson||Derek Hough,0.07
+15,9,15||Apolo Anton Ohno||Karina Smirnoff,0.846
+15,9,15||Emmitt Smith||Cheryl Burke,1.0
+15,9,15||Kelly Monaco||Valentin Chmerkovskiy,0.154
+15,9,15||Melissa Rycroft||Tony Dovolani,0.0
+15,9,15||Shawn Johnson||Derek Hough,0.0
+16,3,16||Alexandra Raisman||Mark Ballas,0.0
+16,3,16||Andy Dick||Sharna Burgess,0.0
+16,3,16||D. L. Hughley||Cheryl Burke,0.0
+16,3,16||Ingo Rademacher||Kym Johnson,0.0
+16,3,16||Jacoby Jones||Karina Smirnoff,0.0
+16,3,16||Kellie Pickler||Derek Hough,0.0
+16,3,16||Lisa Vanderpump||Gleb Savchenko,0.0
+16,3,16||Sean Lowe||Peta Murgatroyd,0.0
+16,3,16||Victor Ortiz||Lindsay Arnold,0.0
+16,3,16||Wynonna Judd||Tony Dovolani,1.0
+16,3,16||Zendaya||Valentin Chmerkovskiy,0.0
+16,4,16||Alexandra Raisman||Mark Ballas,0.0
+16,4,16||Andy Dick||Sharna Burgess,0.0
+16,4,16||D. L. Hughley||Cheryl Burke,0.0
+16,4,16||Ingo Rademacher||Kym Johnson,0.0
+16,4,16||Jacoby Jones||Karina Smirnoff,0.0
+16,4,16||Kellie Pickler||Derek Hough,0.0
+16,4,16||Lisa Vanderpump||Gleb Savchenko,1.0
+16,4,16||Sean Lowe||Peta Murgatroyd,0.0
+16,4,16||Victor Ortiz||Lindsay Arnold,0.0
+16,4,16||Zendaya||Valentin Chmerkovskiy,0.0
+16,5,16||Alexandra Raisman||Mark Ballas,0.0
+16,5,16||Andy Dick||Sharna Burgess,0.0
+16,5,16||D. L. Hughley||Cheryl Burke,1.0
+16,5,16||Ingo Rademacher||Kym Johnson,0.0
+16,5,16||Jacoby Jones||Karina Smirnoff,0.0
+16,5,16||Kellie Pickler||Derek Hough,0.0
+16,5,16||Sean Lowe||Peta Murgatroyd,0.0
+16,5,16||Victor Ortiz||Lindsay Arnold,0.0
+16,5,16||Zendaya||Valentin Chmerkovskiy,0.0
+16,6,16||Alexandra Raisman||Mark Ballas,0.0
+16,6,16||Andy Dick||Sharna Burgess,0.0
+16,6,16||Ingo Rademacher||Kym Johnson,0.0
+16,6,16||Jacoby Jones||Karina Smirnoff,0.0
+16,6,16||Kellie Pickler||Derek Hough,0.0
+16,6,16||Sean Lowe||Peta Murgatroyd,0.0
+16,6,16||Victor Ortiz||Lindsay Arnold,1.0
+16,6,16||Zendaya||Valentin Chmerkovskiy,0.0
+16,7,16||Alexandra Raisman||Mark Ballas,0.0
+16,7,16||Andy Dick||Sharna Burgess,1.0
+16,7,16||Ingo Rademacher||Kym Johnson,0.0
+16,7,16||Jacoby Jones||Karina Smirnoff,0.0
+16,7,16||Kellie Pickler||Derek Hough,0.0
+16,7,16||Sean Lowe||Peta Murgatroyd,0.0
+16,7,16||Zendaya||Valentin Chmerkovskiy,0.0
+16,8,16||Alexandra Raisman||Mark Ballas,0.0
+16,8,16||Ingo Rademacher||Kym Johnson,0.0
+16,8,16||Jacoby Jones||Karina Smirnoff,0.0
+16,8,16||Kellie Pickler||Derek Hough,0.0
+16,8,16||Sean Lowe||Peta Murgatroyd,1.0
+16,8,16||Zendaya||Valentin Chmerkovskiy,0.0
+16,9,16||Alexandra Raisman||Mark Ballas,0.0
+16,9,16||Ingo Rademacher||Kym Johnson,1.0
+16,9,16||Jacoby Jones||Karina Smirnoff,0.0
+16,9,16||Kellie Pickler||Derek Hough,0.0
+16,9,16||Zendaya||Valentin Chmerkovskiy,0.0
+16,10,16||Alexandra Raisman||Mark Ballas,0.825
+16,10,16||Jacoby Jones||Karina Smirnoff,0.175
+16,10,16||Kellie Pickler||Derek Hough,0.0
+16,10,16||Zendaya||Valentin Chmerkovskiy,0.0
+17,2,17||Amber Riley||Derek Hough,0.0
+17,2,17||Bill Engvall||Emma Slater,0.0
+17,2,17||Bill Nye||Tyne Stecklein,0.0
+17,2,17||Brant Daugherty||Peta Murgatroyd,0.0
+17,2,17||Christina Milian||Mark Ballas,0.0
+17,2,17||Corbin Bleu||Karina Smirnoff,0.0
+17,2,17||Elizabeth Berkley Lauren||Valentin Chmerkovskiy,0.0
+17,2,17||Jack Osbourne||Cheryl Burke,0.0
+17,2,17||Keyshawn Johnson||Sharna Burgess,1.0
+17,2,17||Leah Remini||Tony Dovolani,0.0
+17,2,"17||Nicole ""Snooki"" Polizzi||Sasha Farber",0.0
+17,2,17||Valerie Harper||Tristan MacManus,0.0
+17,3,17||Amber Riley||Derek Hough,0.0
+17,3,17||Bill Engvall||Emma Slater,0.0
+17,3,17||Bill Nye||Tyne Stecklein,1.0
+17,3,17||Brant Daugherty||Peta Murgatroyd,0.0
+17,3,17||Christina Milian||Mark Ballas,0.0
+17,3,17||Corbin Bleu||Karina Smirnoff,0.0
+17,3,17||Elizabeth Berkley Lauren||Valentin Chmerkovskiy,0.0
+17,3,17||Jack Osbourne||Cheryl Burke,0.0
+17,3,17||Leah Remini||Tony Dovolani,0.0
+17,3,"17||Nicole ""Snooki"" Polizzi||Sasha Farber",0.0
+17,3,17||Valerie Harper||Tristan MacManus,0.0
+17,4,17||Amber Riley||Derek Hough,0.0
+17,4,17||Bill Engvall||Emma Slater,0.0
+17,4,17||Brant Daugherty||Peta Murgatroyd,0.0
+17,4,17||Christina Milian||Mark Ballas,0.0
+17,4,17||Corbin Bleu||Karina Smirnoff,0.0
+17,4,17||Elizabeth Berkley Lauren||Valentin Chmerkovskiy,0.0
+17,4,17||Jack Osbourne||Cheryl Burke,0.0
+17,4,17||Leah Remini||Tony Dovolani,0.0
+17,4,"17||Nicole ""Snooki"" Polizzi||Sasha Farber",0.0
+17,4,17||Valerie Harper||Tristan MacManus,1.0
+17,5,17||Amber Riley||Derek Hough,0.031
+17,5,17||Bill Engvall||Emma Slater,0.0995
+17,5,17||Brant Daugherty||Peta Murgatroyd,0.009
+17,5,17||Christina Milian||Mark Ballas,0.596
+17,5,17||Corbin Bleu||Karina Smirnoff,0.0
+17,5,17||Elizabeth Berkley Lauren||Valentin Chmerkovskiy,0.0315
+17,5,17||Jack Osbourne||Cheryl Burke,0.009
+17,5,17||Leah Remini||Tony Dovolani,0.214
+17,5,"17||Nicole ""Snooki"" Polizzi||Sasha Farber",0.01
+17,7,17||Amber Riley||Derek Hough,0.0
+17,7,17||Bill Engvall||Emma Slater,0.082
+17,7,17||Brant Daugherty||Peta Murgatroyd,0.0
+17,7,17||Corbin Bleu||Karina Smirnoff,0.0
+17,7,17||Elizabeth Berkley Lauren||Valentin Chmerkovskiy,0.0
+17,7,17||Jack Osbourne||Cheryl Burke,0.0
+17,7,17||Leah Remini||Tony Dovolani,0.011
+17,7,"17||Nicole ""Snooki"" Polizzi||Sasha Farber",0.907
+17,8,17||Amber Riley||Derek Hough,0.0
+17,8,17||Bill Engvall||Emma Slater,0.1725
+17,8,17||Brant Daugherty||Peta Murgatroyd,0.7275
+17,8,17||Corbin Bleu||Karina Smirnoff,0.0
+17,8,17||Elizabeth Berkley Lauren||Valentin Chmerkovskiy,0.1
+17,8,17||Jack Osbourne||Cheryl Burke,0.0
+17,8,17||Leah Remini||Tony Dovolani,0.0
+17,9,17||Amber Riley||Derek Hough,0.1505
+17,9,17||Bill Engvall||Emma Slater,0.776
+17,9,17||Corbin Bleu||Karina Smirnoff,0.0
+17,9,17||Elizabeth Berkley Lauren||Valentin Chmerkovskiy,0.0
+17,9,17||Jack Osbourne||Cheryl Burke,0.035
+17,9,17||Leah Remini||Tony Dovolani,0.0385
+17,10,17||Amber Riley||Derek Hough,0.0
+17,10,17||Bill Engvall||Emma Slater,0.3065
+17,10,17||Corbin Bleu||Karina Smirnoff,0.0
+17,10,17||Jack Osbourne||Cheryl Burke,0.0
+17,10,17||Leah Remini||Tony Dovolani,0.6935
+17,11,17||Amber Riley||Derek Hough,0.0
+17,11,17||Bill Engvall||Emma Slater,1.0
+17,11,17||Corbin Bleu||Karina Smirnoff,0.0
+17,11,17||Jack Osbourne||Cheryl Burke,0.0
+18,2,18||Amy Purdy||Derek Hough,0.009
+18,2,18||Billy Dee Williams||Emma Slater,0.7385
+18,2,18||Candace Cameron Bure||Mark Ballas,0.058
+18,2,18||Charlie White||Sharna Burgess,0.0005
+18,2,18||Cody Simpson||Witney Carson,0.0445
+18,2,18||Danica McKellar||Valentin Chmerkovskiy,0.0055
+18,2,18||Drew Carey||Cheryl Burke,0.076
+18,2,18||James Maslow||Peta Murgatroyd,0.0015
+18,2,18||Meryl Davis||Maksim Chmerkoskiy,0.0005
+18,2,18||NeNe Leakes||Tony Dovolani,0.066
+18,2,18||Sean Avery||Karina Smirnoff,1.0
+18,5,18||Amy Purdy||Derek Hough,0.0
+18,5,18||Candace Cameron Bure||Mark Ballas,0.0
+18,5,18||Charlie White||Sharna Burgess,0.0
+18,5,18||Cody Simpson||Witney Carson,0.7
+18,5,18||Danica McKellar||Valentin Chmerkovskiy,0.0
+18,5,18||Drew Carey||Cheryl Burke,0.3
+18,5,18||James Maslow||Peta Murgatroyd,0.0
+18,5,18||Meryl Davis||Maksim Chmerkoskiy,0.0
+18,5,18||NeNe Leakes||Tony Dovolani,0.0
+18,6,18||Amy Purdy||Derek Hough,0.0
+18,6,18||Candace Cameron Bure||Mark Ballas,0.0
+18,6,18||Charlie White||Sharna Burgess,0.0
+18,6,18||Danica McKellar||Valentin Chmerkovskiy,0.0
+18,6,18||Drew Carey||Cheryl Burke,1.0
+18,6,18||James Maslow||Peta Murgatroyd,0.0
+18,6,18||Meryl Davis||Maksim Chmerkoskiy,0.0
+18,6,18||NeNe Leakes||Tony Dovolani,0.0
+18,7,18||Amy Purdy||Derek Hough,0.0
+18,7,18||Candace Cameron Bure||Mark Ballas,0.0
+18,7,18||Charlie White||Sharna Burgess,0.0
+18,7,18||Danica McKellar||Valentin Chmerkovskiy,0.0
+18,7,18||James Maslow||Peta Murgatroyd,0.0
+18,7,18||Meryl Davis||Maksim Chmerkoskiy,0.0
+18,7,18||NeNe Leakes||Tony Dovolani,1.0
+18,8,18||Amy Purdy||Derek Hough,0.0
+18,8,18||Candace Cameron Bure||Mark Ballas,0.1005
+18,8,18||Charlie White||Sharna Burgess,0.0
+18,8,18||Danica McKellar||Valentin Chmerkovskiy,0.6885
+18,8,18||James Maslow||Peta Murgatroyd,0.1035
+18,8,18||Meryl Davis||Maksim Chmerkoskiy,0.1075
+18,9,18||Amy Purdy||Derek Hough,0.0
+18,9,18||Candace Cameron Bure||Mark Ballas,0.1715
+18,9,18||Charlie White||Sharna Burgess,0.8285
+18,9,18||James Maslow||Peta Murgatroyd,0.0
+18,9,18||Meryl Davis||Maksim Chmerkoskiy,0.0
+18,10,18||Amy Purdy||Derek Hough,0.0
+18,10,18||Candace Cameron Bure||Mark Ballas,0.543
+18,10,18||James Maslow||Peta Murgatroyd,0.457
+18,10,18||Meryl Davis||Maksim Chmerkoskiy,0.0
+19,1,19||Alfonso Ribeiro||Witney Carson,0.0
+19,1,19||Antonio Sabato Jr.||Cheryl Burke,0.0
+19,1,19||Bethany Mota||Derek Hough,0.0
+19,1,19||Betsey Johnson||Tony Dovolani,0.0
+19,1,19||Janel Parrish||Valentin Chmerkovskiy,0.0
+19,1,19||Jonathan Bennett||Allison Holker,0.0
+19,1,19||Lea Thompson||Artem Chigvintsev,0.0
+19,1,19||Lolo Jones||Keo Motsepe,1.0
+19,1,19||Michael Waltrip||Emma Slater,0.0
+19,1,19||Randy Couture||Karina Smirnoff,0.0
+19,1,19||Sadie Robertson||Mark Ballas,0.0
+19,1,19||Tavis Smiley||Sharna Burgess,0.0
+19,1,19||Tommy Chong||Peta Murgatroyd,0.0
+19,2,19||Alfonso Ribeiro||Witney Carson,0.0
+19,2,19||Antonio Sabato Jr.||Cheryl Burke,0.0
+19,2,19||Bethany Mota||Derek Hough,0.0
+19,2,19||Betsey Johnson||Tony Dovolani,0.0
+19,2,19||Janel Parrish||Valentin Chmerkovskiy,0.0
+19,2,19||Jonathan Bennett||Allison Holker,0.0
+19,2,19||Lea Thompson||Artem Chigvintsev,0.0
+19,2,19||Michael Waltrip||Emma Slater,0.023
+19,2,19||Randy Couture||Karina Smirnoff,0.0
+19,2,19||Sadie Robertson||Mark Ballas,0.0
+19,2,19||Tavis Smiley||Sharna Burgess,0.977
+19,2,19||Tommy Chong||Peta Murgatroyd,0.0
+19,3,19||Alfonso Ribeiro||Witney Carson,0.0
+19,3,19||Antonio Sabato Jr.||Cheryl Burke,0.0
+19,3,19||Bethany Mota||Derek Hough,0.0
+19,3,19||Betsey Johnson||Tony Dovolani,0.0
+19,3,19||Janel Parrish||Valentin Chmerkovskiy,0.0
+19,3,19||Jonathan Bennett||Allison Holker,0.0
+19,3,19||Lea Thompson||Artem Chigvintsev,0.0
+19,3,19||Michael Waltrip||Emma Slater,0.0
+19,3,19||Randy Couture||Karina Smirnoff,1.0
+19,3,19||Sadie Robertson||Mark Ballas,0.0
+19,3,19||Tommy Chong||Peta Murgatroyd,0.0
+19,4,19||Alfonso Ribeiro||Witney Carson,0.0
+19,4,19||Antonio Sabato Jr.||Cheryl Burke,0.0
+19,4,19||Bethany Mota||Derek Hough,0.0
+19,4,19||Betsey Johnson||Tony Dovolani,0.807
+19,4,19||Janel Parrish||Valentin Chmerkovskiy,0.0
+19,4,19||Jonathan Bennett||Allison Holker,0.0985
+19,4,19||Lea Thompson||Artem Chigvintsev,0.0
+19,4,19||Michael Waltrip||Emma Slater,0.083
+19,4,19||Sadie Robertson||Mark Ballas,0.0
+19,4,19||Tommy Chong||Peta Murgatroyd,0.0115
+19,6,19||Alfonso Ribeiro||Witney Carson,0.0
+19,6,19||Antonio Sabato Jr.||Cheryl Burke,0.1055
+19,6,19||Bethany Mota||Derek Hough,0.0
+19,6,19||Janel Parrish||Valentin Chmerkovskiy,0.0
+19,6,19||Jonathan Bennett||Allison Holker,0.754
+19,6,19||Lea Thompson||Artem Chigvintsev,0.0
+19,6,19||Michael Waltrip||Emma Slater,0.037
+19,6,19||Sadie Robertson||Mark Ballas,0.0
+19,6,19||Tommy Chong||Peta Murgatroyd,0.1035
+19,7,19||Alfonso Ribeiro||Witney Carson,0.0
+19,7,19||Antonio Sabato Jr.||Cheryl Burke,0.946
+19,7,19||Bethany Mota||Derek Hough,0.0
+19,7,19||Janel Parrish||Valentin Chmerkovskiy,0.0
+19,7,19||Lea Thompson||Artem Chigvintsev,0.0
+19,7,19||Michael Waltrip||Emma Slater,0.054
+19,7,19||Sadie Robertson||Mark Ballas,0.0
+19,7,19||Tommy Chong||Peta Murgatroyd,0.0
+19,8,19||Alfonso Ribeiro||Witney Carson,0.0
+19,8,19||Bethany Mota||Derek Hough,0.0
+19,8,19||Janel Parrish||Valentin Chmerkovskiy,0.0
+19,8,19||Lea Thompson||Artem Chigvintsev,0.0
+19,8,19||Michael Waltrip||Emma Slater,1.0
+19,8,19||Sadie Robertson||Mark Ballas,0.0
+19,8,19||Tommy Chong||Peta Murgatroyd,0.0
+19,9,19||Alfonso Ribeiro||Witney Carson,0.0
+19,9,19||Bethany Mota||Derek Hough,0.0
+19,9,19||Janel Parrish||Valentin Chmerkovskiy,0.0
+19,9,19||Lea Thompson||Artem Chigvintsev,0.472
+19,9,19||Sadie Robertson||Mark Ballas,0.0
+19,9,19||Tommy Chong||Peta Murgatroyd,0.528
+19,10,19||Alfonso Ribeiro||Witney Carson,0.0
+19,10,19||Bethany Mota||Derek Hough,0.0
+19,10,19||Janel Parrish||Valentin Chmerkovskiy,0.0
+19,10,19||Sadie Robertson||Mark Ballas,0.0
+19,10,19||Tommy Chong||Peta Murgatroyd,1.0
+19,11,19||Alfonso Ribeiro||Witney Carson,0.0
+19,11,19||Bethany Mota||Derek Hough,1.0
+19,11,19||Janel Parrish||Valentin Chmerkovskiy,0.0
+19,11,19||Sadie Robertson||Mark Ballas,0.0
+20,2,20||Charlotte McKinney||Keo Motsepe,0.041
+20,2,20||Chris Soules||Witney Carson,0.1215
+20,2,20||Michael Sam||Peta Murgatroyd,0.0175
+20,2,20||Nastia Liukin||Derek Hough,0.0
+20,2,20||Noah Galloway||Sharna Burgess,0.032
+20,2,20||Patti LaBelle||Artem Chigvintsev,0.0185
+20,2,20||Redfoo||Emma Slater,0.739
+20,2,20||Riker Lynch||Allison Holker,0.0
+20,2,20||Robert Herjavec||Kym Johnson,0.0145
+20,2,20||Rumer Willis||Valentin Chmerkovskiy,0.0
+20,2,20||Suzanne Somers||Tony Dovolani,0.016
+20,2,20||Willow Shields||Mark Ballas,0.0
+20,3,20||Charlotte McKinney||Keo Motsepe,1.0
+20,3,20||Chris Soules||Witney Carson,0.0
+20,3,20||Michael Sam||Peta Murgatroyd,0.0
+20,3,20||Nastia Liukin||Derek Hough,0.0
+20,3,20||Noah Galloway||Sharna Burgess,0.0
+20,3,20||Patti LaBelle||Artem Chigvintsev,0.0
+20,3,20||Riker Lynch||Allison Holker,0.0
+20,3,20||Robert Herjavec||Kym Johnson,0.0
+20,3,20||Rumer Willis||Valentin Chmerkovskiy,0.0
+20,3,20||Suzanne Somers||Tony Dovolani,0.0
+20,3,20||Willow Shields||Mark Ballas,0.0
+20,4,20||Chris Soules||Witney Carson,0.037
+20,4,20||Michael Sam||Peta Murgatroyd,0.9435
+20,4,20||Nastia Liukin||Derek Hough,0.0
+20,4,20||Noah Galloway||Sharna Burgess,0.0
+20,4,20||Patti LaBelle||Artem Chigvintsev,0.0
+20,4,20||Riker Lynch||Allison Holker,0.0
+20,4,20||Robert Herjavec||Kym Johnson,0.0
+20,4,20||Rumer Willis||Valentin Chmerkovskiy,0.0
+20,4,20||Suzanne Somers||Tony Dovolani,0.0195
+20,4,20||Willow Shields||Mark Ballas,0.0
+20,5,20||Chris Soules||Witney Carson,0.0125
+20,5,20||Nastia Liukin||Derek Hough,0.0
+20,5,20||Noah Galloway||Sharna Burgess,0.0
+20,5,20||Patti LaBelle||Artem Chigvintsev,0.01
+20,5,20||Riker Lynch||Allison Holker,0.0
+20,5,20||Robert Herjavec||Kym Johnson,0.084
+20,5,20||Rumer Willis||Valentin Chmerkovskiy,0.0
+20,5,20||Suzanne Somers||Tony Dovolani,0.8935
+20,5,20||Willow Shields||Mark Ballas,0.0
+20,6,20||Chris Soules||Witney Carson,0.0
+20,6,20||Nastia Liukin||Derek Hough,0.0
+20,6,20||Noah Galloway||Sharna Burgess,0.0
+20,6,20||Patti LaBelle||Artem Chigvintsev,0.9895
+20,6,20||Riker Lynch||Allison Holker,0.0
+20,6,20||Robert Herjavec||Kym Johnson,0.0105
+20,6,20||Rumer Willis||Valentin Chmerkovskiy,0.0
+20,6,20||Willow Shields||Mark Ballas,0.0
+20,7,20||Chris Soules||Witney Carson,0.273
+20,7,20||Nastia Liukin||Derek Hough,0.0
+20,7,20||Noah Galloway||Sharna Burgess,0.0045
+20,7,20||Riker Lynch||Allison Holker,0.015
+20,7,20||Robert Herjavec||Kym Johnson,0.2785
+20,7,20||Rumer Willis||Valentin Chmerkovskiy,0.017
+20,7,20||Willow Shields||Mark Ballas,0.412
+20,8,20||Chris Soules||Witney Carson,0.9695
+20,8,20||Nastia Liukin||Derek Hough,0.0
+20,8,20||Noah Galloway||Sharna Burgess,0.0305
+20,8,20||Riker Lynch||Allison Holker,0.0
+20,8,20||Robert Herjavec||Kym Johnson,1.0
+20,8,20||Rumer Willis||Valentin Chmerkovskiy,0.0
+20,9,20||Nastia Liukin||Derek Hough,0.0
+20,9,20||Noah Galloway||Sharna Burgess,0.5825
+20,9,20||Riker Lynch||Allison Holker,0.0
+20,9,20||Rumer Willis||Valentin Chmerkovskiy,0.4175
+21,2,21||Alek Skarlatos||Lindsay Arnold,0.0
+21,2,21||Alexa PenaVega||Mark Ballas,0.0
+21,2,21||Andy Grammer||Allison Holker,0.0
+21,2,21||Bindi Irwin||Derek Hough,0.0
+21,2,21||Carlos PenaVega||Witney Carson,0.0
+21,2,21||Chaka Khan||Keo Motsepe,1.0
+21,2,21||Gary Busey||Anna Trebunskaya,0.0
+21,2,21||Hayes Grier||Emma Slater,0.0
+21,2,21||Kim Zolciak-Biermann||Tony Dovolani,0.0
+21,2,21||Nick Carter||Sharna Burgess,0.0
+21,2,21||Paula Deen||Louis van Amstel,0.0
+21,2,21||Tamar Braxton||Valentin Chmerkovskiy,0.0
+21,2,21||Victor Espinoza||Karina Smirnoff,1.0
+21,4,21||Alek Skarlatos||Lindsay Arnold,0.0
+21,4,21||Alexa PenaVega||Mark Ballas,0.0
+21,4,21||Andy Grammer||Allison Holker,0.0
+21,4,21||Bindi Irwin||Derek Hough,0.0
+21,4,21||Carlos PenaVega||Witney Carson,0.0
+21,4,21||Gary Busey||Anna Trebunskaya,1.0
+21,4,21||Hayes Grier||Emma Slater,0.0
+21,4,21||Nick Carter||Sharna Burgess,0.0
+21,4,21||Paula Deen||Louis van Amstel,0.0
+21,4,21||Tamar Braxton||Valentin Chmerkovskiy,0.0
+21,6,21||Alek Skarlatos||Lindsay Arnold,0.0
+21,6,21||Alexa PenaVega||Mark Ballas,0.0
+21,6,21||Andy Grammer||Allison Holker,0.0
+21,6,21||Bindi Irwin||Derek Hough,0.0
+21,6,21||Carlos PenaVega||Witney Carson,0.0
+21,6,21||Hayes Grier||Emma Slater,0.0
+21,6,21||Nick Carter||Sharna Burgess,0.0
+21,6,21||Paula Deen||Louis van Amstel,1.0
+21,6,21||Tamar Braxton||Valentin Chmerkovskiy,0.0
+21,7,21||Alek Skarlatos||Lindsay Arnold,0.051
+21,7,21||Alexa PenaVega||Mark Ballas,0.0125
+21,7,21||Andy Grammer||Allison Holker,0.0
+21,7,21||Bindi Irwin||Derek Hough,0.0
+21,7,21||Carlos PenaVega||Witney Carson,0.0
+21,7,21||Hayes Grier||Emma Slater,0.8615
+21,7,21||Nick Carter||Sharna Burgess,0.0385
+21,7,21||Tamar Braxton||Valentin Chmerkovskiy,0.0365
+21,8,21||Alek Skarlatos||Lindsay Arnold,0.0
+21,8,21||Alexa PenaVega||Mark Ballas,0.0
+21,8,21||Andy Grammer||Allison Holker,1.0
+21,8,21||Bindi Irwin||Derek Hough,0.0
+21,8,21||Carlos PenaVega||Witney Carson,0.0
+21,8,21||Nick Carter||Sharna Burgess,0.0
+21,8,21||Tamar Braxton||Valentin Chmerkovskiy,0.0
+21,9,21||Alek Skarlatos||Lindsay Arnold,0.3175
+21,9,21||Alexa PenaVega||Mark Ballas,0.0
+21,9,21||Bindi Irwin||Derek Hough,0.0
+21,9,21||Carlos PenaVega||Witney Carson,0.146
+21,9,21||Nick Carter||Sharna Burgess,0.088
+21,9,21||Tamar Braxton||Valentin Chmerkovskiy,0.4485
+21,11,21||Alek Skarlatos||Lindsay Arnold,0.797
+21,11,21||Bindi Irwin||Derek Hough,0.0
+21,11,21||Carlos PenaVega||Witney Carson,0.0
+21,11,21||Nick Carter||Sharna Burgess,0.203
+22,2,22||Antonio Brown||Sharna Burgess,0.0
+22,2,22||Doug Flutie||Karina Smirnoff,0.0
+22,2,22||Geraldo Rivera||Edyta Sliwinska,1.0
+22,2,22||Ginger Zee||Valentin Chmerkovskiy,0.0
+22,2,22||Jodie Sweetin||Keo Motsepe,0.0
+22,2,22||Kim Fields||Sasha Farber,0.0
+22,2,22||Marla Maples||Tony Dovolani,0.0
+22,2,22||Mischa Barton||Artem Chigvintsev,0.0
+22,2,22||Nyle DiMarco||Peta Murgatroyd,0.0
+22,2,22||Paige VanZant||Mark Ballas,0.0
+22,2,22||Von Miller||Witney Carson,0.0
+22,2,22||Wanya Morris||Lindsay Arnold,0.0
+22,3,22||Antonio Brown||Sharna Burgess,0.0
+22,3,22||Doug Flutie||Karina Smirnoff,0.0
+22,3,22||Ginger Zee||Valentin Chmerkovskiy,0.0
+22,3,22||Jodie Sweetin||Keo Motsepe,0.0
+22,3,22||Kim Fields||Sasha Farber,0.0
+22,3,22||Marla Maples||Tony Dovolani,0.0
+22,3,22||Mischa Barton||Artem Chigvintsev,1.0
+22,3,22||Nyle DiMarco||Peta Murgatroyd,0.0
+22,3,22||Paige VanZant||Mark Ballas,0.0
+22,3,22||Von Miller||Witney Carson,0.0
+22,3,22||Wanya Morris||Lindsay Arnold,0.0
+22,4,22||Antonio Brown||Sharna Burgess,0.0
+22,4,22||Doug Flutie||Karina Smirnoff,0.061
+22,4,22||Ginger Zee||Valentin Chmerkovskiy,0.0
+22,4,22||Jodie Sweetin||Keo Motsepe,0.0085
+22,4,22||Kim Fields||Sasha Farber,0.0
+22,4,22||Marla Maples||Tony Dovolani,0.9305
+22,4,22||Nyle DiMarco||Peta Murgatroyd,0.0
+22,4,22||Paige VanZant||Mark Ballas,0.0
+22,4,22||Von Miller||Witney Carson,0.0
+22,4,22||Wanya Morris||Lindsay Arnold,0.0
+22,6,22||Antonio Brown||Sharna Burgess,0.0
+22,6,22||Doug Flutie||Karina Smirnoff,1.0
+22,6,22||Ginger Zee||Valentin Chmerkovskiy,0.0
+22,6,22||Jodie Sweetin||Keo Motsepe,0.0
+22,6,22||Kim Fields||Sasha Farber,0.0
+22,6,22||Nyle DiMarco||Peta Murgatroyd,0.0
+22,6,22||Paige VanZant||Mark Ballas,0.0
+22,6,22||Von Miller||Witney Carson,0.0
+22,6,22||Wanya Morris||Lindsay Arnold,0.0
+22,7,22||Antonio Brown||Sharna Burgess,0.0
+22,7,22||Ginger Zee||Valentin Chmerkovskiy,0.0
+22,7,22||Jodie Sweetin||Keo Motsepe,0.03
+22,7,22||Kim Fields||Sasha Farber,0.9875
+22,7,22||Nyle DiMarco||Peta Murgatroyd,0.0
+22,7,22||Paige VanZant||Mark Ballas,0.0
+22,7,22||Von Miller||Witney Carson,0.9825
+22,7,22||Wanya Morris||Lindsay Arnold,0.0
+22,8,22||Antonio Brown||Sharna Burgess,0.277
+22,8,22||Ginger Zee||Valentin Chmerkovskiy,0.0
+22,8,22||Jodie Sweetin||Keo Motsepe,0.0
+22,8,22||Nyle DiMarco||Peta Murgatroyd,0.0855
+22,8,22||Paige VanZant||Mark Ballas,0.1475
+22,8,22||Wanya Morris||Lindsay Arnold,0.49
+22,9,22||Antonio Brown||Sharna Burgess,1.0
+22,9,22||Ginger Zee||Valentin Chmerkovskiy,0.5445
+22,9,22||Nyle DiMarco||Peta Murgatroyd,0.4555
+22,9,22||Paige VanZant||Mark Ballas,0.0
+22,9,22||Wanya Morris||Lindsay Arnold,0.0
+23,2,23||Amber Rose||Maksim Chmerkoskiy,0.0
+23,2,23||Babyface||Allison Holker,0.0
+23,2,23||Calvin Johnson Jr.||Lindsay Arnold,0.0
+23,2,23||Jake T. Austin||Jenna Johnson,1.0
+23,2,23||James Hinchcliffe||Sharna Burgess,0.0
+23,2,23||Jana Kramer||Gleb Savchenko,0.0
+23,2,23||Laurie Hernandez||Valentin Chmerkovskiy,0.0
+23,2,23||Marilu Henner||Derek Hough,0.0
+23,2,23||Maureen McCormick||Artem Chigvintsev,0.0
+23,2,23||Rick Perry||Emma Slater,0.0
+23,2,23||Ryan Lochte||Cheryl Burke,0.0
+23,2,23||Terra Jole||Sasha Farber,0.0
+23,2,23||Vanilla Ice||Witney Carson,0.0
+23,3,23||Amber Rose||Maksim Chmerkoskiy,0.0
+23,3,23||Babyface||Allison Holker,0.0
+23,3,23||Calvin Johnson Jr.||Lindsay Arnold,0.0
+23,3,23||James Hinchcliffe||Sharna Burgess,0.0
+23,3,23||Jana Kramer||Gleb Savchenko,0.0
+23,3,23||Laurie Hernandez||Valentin Chmerkovskiy,0.0
+23,3,23||Marilu Henner||Derek Hough,0.0
+23,3,23||Maureen McCormick||Artem Chigvintsev,0.0
+23,3,23||Rick Perry||Emma Slater,1.0
+23,3,23||Ryan Lochte||Cheryl Burke,0.0
+23,3,23||Terra Jole||Sasha Farber,0.0
+23,3,23||Vanilla Ice||Witney Carson,0.0
+23,4,23||Amber Rose||Maksim Chmerkoskiy,0.0
+23,4,23||Babyface||Allison Holker,1.0
+23,4,23||Calvin Johnson Jr.||Lindsay Arnold,0.0
+23,4,23||James Hinchcliffe||Sharna Burgess,0.0
+23,4,23||Jana Kramer||Gleb Savchenko,0.0
+23,4,23||Laurie Hernandez||Valentin Chmerkovskiy,0.0
+23,4,23||Marilu Henner||Derek Hough,0.0235
+23,4,23||Maureen McCormick||Artem Chigvintsev,0.0
+23,4,23||Ryan Lochte||Cheryl Burke,0.013
+23,4,23||Terra Jole||Sasha Farber,0.0
+23,4,23||Vanilla Ice||Witney Carson,0.9635
+23,6,23||Amber Rose||Maksim Chmerkoskiy,1.0
+23,6,23||Calvin Johnson Jr.||Lindsay Arnold,0.0
+23,6,23||James Hinchcliffe||Sharna Burgess,0.0
+23,6,23||Jana Kramer||Gleb Savchenko,0.0
+23,6,23||Laurie Hernandez||Valentin Chmerkovskiy,0.0
+23,6,23||Marilu Henner||Derek Hough,0.0
+23,6,23||Maureen McCormick||Artem Chigvintsev,0.0
+23,6,23||Ryan Lochte||Cheryl Burke,0.0
+23,6,23||Terra Jole||Sasha Farber,0.0
+23,7,23||Calvin Johnson Jr.||Lindsay Arnold,0.0
+23,7,23||James Hinchcliffe||Sharna Burgess,0.0
+23,7,23||Jana Kramer||Gleb Savchenko,0.0
+23,7,23||Laurie Hernandez||Valentin Chmerkovskiy,0.0
+23,7,23||Marilu Henner||Derek Hough,0.0305
+23,7,23||Maureen McCormick||Artem Chigvintsev,0.9695
+23,7,23||Ryan Lochte||Cheryl Burke,0.0
+23,7,23||Terra Jole||Sasha Farber,0.0
+23,8,23||Calvin Johnson Jr.||Lindsay Arnold,0.0
+23,8,23||James Hinchcliffe||Sharna Burgess,0.0
+23,8,23||Jana Kramer||Gleb Savchenko,0.0
+23,8,23||Laurie Hernandez||Valentin Chmerkovskiy,0.0
+23,8,23||Marilu Henner||Derek Hough,0.2055
+23,8,23||Ryan Lochte||Cheryl Burke,0.673
+23,8,23||Terra Jole||Sasha Farber,0.1215
+23,9,23||Calvin Johnson Jr.||Lindsay Arnold,0.0
+23,9,23||James Hinchcliffe||Sharna Burgess,0.0
+23,9,23||Jana Kramer||Gleb Savchenko,0.0
+23,9,23||Laurie Hernandez||Valentin Chmerkovskiy,0.0
+23,9,23||Marilu Henner||Derek Hough,1.0
+23,9,23||Terra Jole||Sasha Farber,0.0
+23,10,23||Calvin Johnson Jr.||Lindsay Arnold,0.5155
+23,10,23||James Hinchcliffe||Sharna Burgess,0.1965
+23,10,23||Jana Kramer||Gleb Savchenko,0.288
+23,10,23||Laurie Hernandez||Valentin Chmerkovskiy,0.0
+23,10,23||Terra Jole||Sasha Farber,0.0
+23,11,23||Calvin Johnson Jr.||Lindsay Arnold,0.0
+23,11,23||James Hinchcliffe||Sharna Burgess,0.0
+23,11,23||Jana Kramer||Gleb Savchenko,1.0
+23,11,23||Laurie Hernandez||Valentin Chmerkovskiy,0.0
+24,2,24||Bonner Bolton||Sharna Burgess,0.0
+24,2,24||Charo||Keo Motsepe,0.0
+24,2,24||Chris Kattan||Witney Carson,1.0
+24,2,24||David Ross||Lindsay Arnold,0.0
+24,2,24||Erika Jayne||Gleb Savchenko,0.0
+24,2,24||Heather Morris||Maksim Chmerkoskiy,0.0
+24,2,24||Mr. T||Kym Herjavec,0.0
+24,2,24||Nancy Kerrigan||Artem Chigvintsev,0.0
+24,2,24||Nick Viall||Peta Murgatroyd,0.0
+24,2,24||Normani||Valentin Chmerkovskiy,0.0
+24,2,24||Rashad Jennings||Emma Slater,0.0
+24,2,24||Simone Biles||Sasha Farber,0.0
+24,3,24||Bonner Bolton||Sharna Burgess,0.0
+24,3,24||Charo||Keo Motsepe,1.0
+24,3,24||David Ross||Lindsay Arnold,0.0
+24,3,24||Erika Jayne||Gleb Savchenko,0.0
+24,3,24||Heather Morris||Maksim Chmerkoskiy,0.0
+24,3,24||Mr. T||Kym Herjavec,0.0
+24,3,24||Nancy Kerrigan||Artem Chigvintsev,0.0
+24,3,24||Nick Viall||Peta Murgatroyd,0.0
+24,3,24||Normani||Valentin Chmerkovskiy,0.0
+24,3,24||Rashad Jennings||Emma Slater,0.0
+24,3,24||Simone Biles||Sasha Farber,0.0
+24,4,24||Bonner Bolton||Sharna Burgess,0.0
+24,4,24||David Ross||Lindsay Arnold,0.0
+24,4,24||Erika Jayne||Gleb Savchenko,0.0
+24,4,24||Heather Morris||Maksim Chmerkoskiy,0.0
+24,4,24||Mr. T||Kym Herjavec,1.0
+24,4,24||Nancy Kerrigan||Artem Chigvintsev,0.0
+24,4,24||Nick Viall||Peta Murgatroyd,0.0
+24,4,24||Normani||Valentin Chmerkovskiy,0.0
+24,4,24||Rashad Jennings||Emma Slater,0.0
+24,4,24||Simone Biles||Sasha Farber,0.0
+24,5,24||Bonner Bolton||Sharna Burgess,0.027
+24,5,24||David Ross||Lindsay Arnold,0.0605
+24,5,24||Erika Jayne||Gleb Savchenko,0.9125
+24,5,24||Heather Morris||Maksim Chmerkoskiy,0.0
+24,5,24||Nancy Kerrigan||Artem Chigvintsev,0.0
+24,5,24||Nick Viall||Peta Murgatroyd,0.0
+24,5,24||Normani||Valentin Chmerkovskiy,0.0
+24,5,24||Rashad Jennings||Emma Slater,0.0
+24,5,24||Simone Biles||Sasha Farber,0.0
+24,6,24||Bonner Bolton||Sharna Burgess,0.121
+24,6,24||David Ross||Lindsay Arnold,0.1325
+24,6,24||Heather Morris||Maksim Chmerkoskiy,0.52
+24,6,24||Nancy Kerrigan||Artem Chigvintsev,0.047
+24,6,24||Nick Viall||Peta Murgatroyd,0.1415
+24,6,24||Normani||Valentin Chmerkovskiy,0.0065
+24,6,24||Rashad Jennings||Emma Slater,0.01
+24,6,24||Simone Biles||Sasha Farber,0.0215
+24,7,24||Bonner Bolton||Sharna Burgess,0.211
+24,7,24||David Ross||Lindsay Arnold,0.1685
+24,7,24||Nancy Kerrigan||Artem Chigvintsev,0.735
+24,7,24||Nick Viall||Peta Murgatroyd,0.8855
+24,7,24||Normani||Valentin Chmerkovskiy,0.0
+24,7,24||Rashad Jennings||Emma Slater,0.0
+24,7,24||Simone Biles||Sasha Farber,0.0
+24,8,24||Bonner Bolton||Sharna Burgess,1.0
+24,8,24||David Ross||Lindsay Arnold,0.0
+24,8,24||Normani||Valentin Chmerkovskiy,0.0
+24,8,24||Rashad Jennings||Emma Slater,0.0
+24,8,24||Simone Biles||Sasha Farber,0.0
+24,9,24||David Ross||Lindsay Arnold,0.7545
+24,9,24||Normani||Valentin Chmerkovskiy,0.2455
+24,9,24||Rashad Jennings||Emma Slater,0.0
+24,9,24||Simone Biles||Sasha Farber,0.0
+25,2,25||Barbara Corcoran||Keo Motsepe,1.0
+25,2,25||Debbie Gibson||Alan Bersten,1.0
+25,2,25||Derek Fisher||Sharna Burgess,0.0
+25,2,25||Drew Scott||Emma Slater,0.0
+25,2,25||Frankie Muniz||Witney Carson,0.0
+25,2,25||Jordan Fisher||Lindsay Arnold,0.0
+25,2,25||Lindsey Stirling||Mark Ballas,0.0
+25,2,25||Nick Lachey||Peta Murgatroyd,0.0
+25,2,25||Nikki Bella||Artem Chigvintsev,0.0
+25,2,25||Sasha Pieterse||Gleb Savchenko,0.0
+25,2,25||Terrell Owens||Cheryl Burke,0.0
+25,2,25||Vanessa Lachey||Maksim Chmerkoskiy,0.0
+25,2,25||Victoria Arlen||Valentin Chmerkovskiy,0.0
+25,4,25||Derek Fisher||Sharna Burgess,0.9855
+25,4,25||Drew Scott||Emma Slater,0.0
+25,4,25||Frankie Muniz||Witney Carson,0.0
+25,4,25||Jordan Fisher||Lindsay Arnold,0.0
+25,4,25||Lindsey Stirling||Mark Ballas,0.0
+25,4,25||Nick Lachey||Peta Murgatroyd,0.0145
+25,4,25||Nikki Bella||Artem Chigvintsev,0.0
+25,4,25||Sasha Pieterse||Gleb Savchenko,0.0
+25,4,25||Terrell Owens||Cheryl Burke,0.0
+25,4,25||Vanessa Lachey||Maksim Chmerkoskiy,0.0
+25,4,25||Victoria Arlen||Valentin Chmerkovskiy,0.0
+25,5,25||Drew Scott||Emma Slater,0.0
+25,5,25||Frankie Muniz||Witney Carson,0.0
+25,5,25||Jordan Fisher||Lindsay Arnold,0.0
+25,5,25||Lindsey Stirling||Mark Ballas,0.0
+25,5,25||Nick Lachey||Peta Murgatroyd,0.0445
+25,5,25||Nikki Bella||Artem Chigvintsev,0.0
+25,5,25||Sasha Pieterse||Gleb Savchenko,0.9555
+25,5,25||Terrell Owens||Cheryl Burke,0.0
+25,5,25||Vanessa Lachey||Maksim Chmerkoskiy,0.0
+25,5,25||Victoria Arlen||Valentin Chmerkovskiy,0.0
+25,6,25||Drew Scott||Emma Slater,0.0
+25,6,25||Frankie Muniz||Witney Carson,0.0
+25,6,25||Jordan Fisher||Lindsay Arnold,0.0
+25,6,25||Lindsey Stirling||Mark Ballas,0.0
+25,6,25||Nick Lachey||Peta Murgatroyd,1.0
+25,6,25||Nikki Bella||Artem Chigvintsev,0.0
+25,6,25||Terrell Owens||Cheryl Burke,0.0
+25,6,25||Vanessa Lachey||Maksim Chmerkoskiy,0.0
+25,6,25||Victoria Arlen||Valentin Chmerkovskiy,0.0
+25,7,25||Drew Scott||Emma Slater,0.0
+25,7,25||Frankie Muniz||Witney Carson,0.0
+25,7,25||Jordan Fisher||Lindsay Arnold,0.0
+25,7,25||Lindsey Stirling||Mark Ballas,0.0505
+25,7,25||Nikki Bella||Artem Chigvintsev,1.0
+25,7,25||Terrell Owens||Cheryl Burke,0.107
+25,7,25||Vanessa Lachey||Maksim Chmerkoskiy,0.8425
+25,7,25||Victoria Arlen||Valentin Chmerkovskiy,0.0
+25,8,25||Drew Scott||Emma Slater,0.199
+25,8,25||Frankie Muniz||Witney Carson,0.0
+25,8,25||Jordan Fisher||Lindsay Arnold,0.0
+25,8,25||Lindsey Stirling||Mark Ballas,0.0
+25,8,25||Terrell Owens||Cheryl Burke,0.667
+25,8,25||Victoria Arlen||Valentin Chmerkovskiy,0.134
+25,9,25||Drew Scott||Emma Slater,0.4745
+25,9,25||Frankie Muniz||Witney Carson,0.2035
+25,9,25||Jordan Fisher||Lindsay Arnold,0.0
+25,9,25||Lindsey Stirling||Mark Ballas,0.0
+25,9,25||Victoria Arlen||Valentin Chmerkovskiy,0.322
+25,10,25||Drew Scott||Emma Slater,1.0
+25,10,25||Frankie Muniz||Witney Carson,0.0
+25,10,25||Jordan Fisher||Lindsay Arnold,0.0
+25,10,25||Lindsey Stirling||Mark Ballas,0.0
+26,1,26||Adam Rippon||Jenna Johnson,0.0
+26,1,26||Arike Ogunbowale||Gleb Savchenko,0.0
+26,1,26||Chris Mazdzer||Witney Carson,0.0
+26,1,26||Jamie Anderson||Artem Chigvintsev,1.0
+26,1,26||Jennie Finch Daigle||Keo Motsepe,0.0
+26,1,26||Johnny Damon||Emma Slater,1.0
+26,1,26||Josh Norman||Sharna Burgess,0.0
+26,1,26||Kareem Abdul-Jabbar||Lindsay Arnold,0.0
+26,1,26||Mirai Nagasu||Alan Bersten,0.0
+26,1,26||Tonya Harding||Sasha Farber,0.0
+26,2,26||Adam Rippon||Jenna Johnson,0.0
+26,2,26||Arike Ogunbowale||Gleb Savchenko,0.8525
+26,2,26||Chris Mazdzer||Witney Carson,0.029
+26,2,26||Jennie Finch Daigle||Keo Motsepe,0.047
+26,2,26||Josh Norman||Sharna Burgess,0.045
+26,2,26||Kareem Abdul-Jabbar||Lindsay Arnold,1.0
+26,2,26||Mirai Nagasu||Alan Bersten,0.0
+26,2,26||Tonya Harding||Sasha Farber,0.0265
+26,3,26||Adam Rippon||Jenna Johnson,0.0
+26,3,26||Chris Mazdzer||Witney Carson,1.0
+26,3,26||Jennie Finch Daigle||Keo Motsepe,1.0
+26,3,26||Josh Norman||Sharna Burgess,0.0
+26,3,26||Mirai Nagasu||Alan Bersten,1.0
+26,3,26||Tonya Harding||Sasha Farber,0.0
+27,1,27||Alexis Ren||Alan Bersten,0.0
+27,1,27||Bobby Bones||Sharna Burgess,0.0
+27,1,27||Danelle Umstead||Artem Chigvintsev,0.0
+27,1,27||DeMarcus Ware||Lindsay Arnold,0.0
+27,1,27||Evanna Lynch||Keo Motsepe,0.0
+27,1,27||Joe Amabile||Jenna Johnson,0.0635
+27,1,27||John Schneider||Emma Slater,0.0
+27,1,27||Juan Pablo Di Pace||Cheryl Burke,0.0
+27,1,27||Mary Lou Retton||Sasha Farber,0.0
+27,1,27||Milo Manheim||Witney Carson,0.0
+27,1,27||Nancy McKeon||Valentin Chmerkovskiy,0.0
+27,1,27||Nikki Glaser||Gleb Savchenko,0.9365
+27,1,27||Tinashe||Brandon Armstrong,0.0
+27,2,27||Alexis Ren||Alan Bersten,0.0
+27,2,27||Bobby Bones||Sharna Burgess,0.0
+27,2,27||Danelle Umstead||Artem Chigvintsev,0.993
+27,2,27||DeMarcus Ware||Lindsay Arnold,0.0
+27,2,27||Evanna Lynch||Keo Motsepe,0.0
+27,2,27||Joe Amabile||Jenna Johnson,0.007
+27,2,27||John Schneider||Emma Slater,0.0
+27,2,27||Juan Pablo Di Pace||Cheryl Burke,0.0
+27,2,27||Mary Lou Retton||Sasha Farber,0.0
+27,2,27||Milo Manheim||Witney Carson,0.0
+27,2,27||Nancy McKeon||Valentin Chmerkovskiy,0.0
+27,2,27||Tinashe||Brandon Armstrong,0.0
+27,3,27||Alexis Ren||Alan Bersten,0.0
+27,3,27||Bobby Bones||Sharna Burgess,0.0
+27,3,27||DeMarcus Ware||Lindsay Arnold,0.0
+27,3,27||Evanna Lynch||Keo Motsepe,0.0
+27,3,27||Joe Amabile||Jenna Johnson,0.066
+27,3,27||John Schneider||Emma Slater,0.0135
+27,3,27||Juan Pablo Di Pace||Cheryl Burke,0.0
+27,3,27||Mary Lou Retton||Sasha Farber,0.0
+27,3,27||Milo Manheim||Witney Carson,0.0
+27,3,27||Nancy McKeon||Valentin Chmerkovskiy,0.9205
+27,3,27||Tinashe||Brandon Armstrong,0.0
+27,4,27||Alexis Ren||Alan Bersten,0.003
+27,4,27||Bobby Bones||Sharna Burgess,0.121
+27,4,27||DeMarcus Ware||Lindsay Arnold,0.037
+27,4,27||Evanna Lynch||Keo Motsepe,0.0075
+27,4,27||Joe Amabile||Jenna Johnson,0.3995
+27,4,27||John Schneider||Emma Slater,0.0955
+27,4,27||Juan Pablo Di Pace||Cheryl Burke,0.0065
+27,4,27||Mary Lou Retton||Sasha Farber,0.0
+27,4,27||Milo Manheim||Witney Carson,0.0
+27,4,27||Tinashe||Brandon Armstrong,0.33
+27,6,27||Alexis Ren||Alan Bersten,0.0
+27,6,27||Bobby Bones||Sharna Burgess,0.0545
+27,6,27||DeMarcus Ware||Lindsay Arnold,0.0
+27,6,27||Evanna Lynch||Keo Motsepe,0.0
+27,6,27||Joe Amabile||Jenna Johnson,0.047
+27,6,27||John Schneider||Emma Slater,0.191
+27,6,27||Juan Pablo Di Pace||Cheryl Burke,0.0
+27,6,27||Mary Lou Retton||Sasha Farber,0.7075
+27,6,27||Milo Manheim||Witney Carson,0.0
+27,7,27||Alexis Ren||Alan Bersten,0.0
+27,7,27||Bobby Bones||Sharna Burgess,0.0105
+27,7,27||DeMarcus Ware||Lindsay Arnold,0.8995
+27,7,27||Evanna Lynch||Keo Motsepe,0.0
+27,7,27||Joe Amabile||Jenna Johnson,0.218
+27,7,27||John Schneider||Emma Slater,0.872
+27,7,27||Juan Pablo Di Pace||Cheryl Burke,0.0
+27,7,27||Milo Manheim||Witney Carson,0.0
+27,8,27||Alexis Ren||Alan Bersten,0.0
+27,8,27||Bobby Bones||Sharna Burgess,0.856
+27,8,27||Evanna Lynch||Keo Motsepe,0.035
+27,8,27||Joe Amabile||Jenna Johnson,1.0
+27,8,27||Juan Pablo Di Pace||Cheryl Burke,0.0
+27,8,27||Milo Manheim||Witney Carson,0.109
+28,2,28||Ally Brooke||Sasha Farber,0.0
+28,2,28||Hannah Brown||Alan Bersten,0.0
+28,2,28||James Van Der Beek||Emma Slater,0.0
+28,2,28||Karamo Brown||Jenna Johnson,0.0
+28,2,28||Kate Flannery||Pasha Pashkov,0.0
+28,2,28||Kel Mitchell||Witney Carson,0.0
+28,2,28||Lamar Odom||Peta Murgatroyd,0.6345
+28,2,28||Lauren Alaina||Gleb Savchenko,0.0
+28,2,28||Mary Wilson||Brandon Armstrong,0.2935
+28,2,28||Ray Lewis||Cheryl Burke,0.069
+28,2,28||Sailor Brinkley-Cook||Valentin Chmerkovskiy,0.001
+28,2,28||Sean Spicer||Lindsay Arnold,0.002
+28,4,28||Ally Brooke||Sasha Farber,0.0
+28,4,28||Hannah Brown||Alan Bersten,0.0
+28,4,28||James Van Der Beek||Emma Slater,0.0035
+28,4,28||Karamo Brown||Jenna Johnson,0.002
+28,4,28||Kate Flannery||Pasha Pashkov,0.0115
+28,4,28||Kel Mitchell||Witney Carson,0.0
+28,4,28||Lamar Odom||Peta Murgatroyd,0.942
+28,4,28||Lauren Alaina||Gleb Savchenko,0.0
+28,4,28||Sailor Brinkley-Cook||Valentin Chmerkovskiy,0.0
+28,4,28||Sean Spicer||Lindsay Arnold,0.041
+28,6,28||Ally Brooke||Sasha Farber,0.1595
+28,6,28||Hannah Brown||Alan Bersten,0.1275
+28,6,28||James Van Der Beek||Emma Slater,0.0035
+28,6,28||Karamo Brown||Jenna Johnson,0.1235
+28,6,28||Kate Flannery||Pasha Pashkov,0.0025
+28,6,28||Kel Mitchell||Witney Carson,0.0545
+28,6,28||Lauren Alaina||Gleb Savchenko,0.0495
+28,6,28||Sailor Brinkley-Cook||Valentin Chmerkovskiy,0.029
+28,6,28||Sean Spicer||Lindsay Arnold,0.4505
+28,7,28||Ally Brooke||Sasha Farber,0.0035
+28,7,28||Hannah Brown||Alan Bersten,0.009
+28,7,28||James Van Der Beek||Emma Slater,0.002
+28,7,28||Karamo Brown||Jenna Johnson,0.2495
+28,7,28||Kate Flannery||Pasha Pashkov,0.2055
+28,7,28||Kel Mitchell||Witney Carson,0.015
+28,7,28||Lauren Alaina||Gleb Savchenko,0.002
+28,7,28||Sean Spicer||Lindsay Arnold,0.5135
+28,8,28||Ally Brooke||Sasha Farber,0.0035
+28,8,28||Hannah Brown||Alan Bersten,0.001
+28,8,28||James Van Der Beek||Emma Slater,0.0
+28,8,28||Kate Flannery||Pasha Pashkov,0.2
+28,8,28||Kel Mitchell||Witney Carson,0.0035
+28,8,28||Lauren Alaina||Gleb Savchenko,0.2635
+28,8,28||Sean Spicer||Lindsay Arnold,0.5285
+28,9,28||Ally Brooke||Sasha Farber,0.0
+28,9,28||Hannah Brown||Alan Bersten,0.03
+28,9,28||James Van Der Beek||Emma Slater,0.0305
+28,9,28||Kel Mitchell||Witney Carson,0.0
+28,9,28||Lauren Alaina||Gleb Savchenko,0.084
+28,9,28||Sean Spicer||Lindsay Arnold,0.8555
+28,10,28||Ally Brooke||Sasha Farber,0.0
+28,10,28||Hannah Brown||Alan Bersten,0.16
+28,10,28||James Van Der Beek||Emma Slater,0.6735
+28,10,28||Kel Mitchell||Witney Carson,0.0
+28,10,28||Lauren Alaina||Gleb Savchenko,0.1665
+29,2,29||AJ McLean||Cheryl Burke,0.0
+29,2,29||Anne Heche||Keo Motsepe,0.0
+29,2,29||Carole Baskin||Pasha Pashkov,0.0035
+29,2,29||Charles Oakley||Emma Slater,0.842
+29,2,29||Chrishell Stause||Gleb Savchenko,0.0
+29,2,29||Jeannie Mai||Brandon Armstrong,0.0
+29,2,29||Jesse Metcalfe||Sharna Burgess,0.0
+29,2,29||Johnny Weir||Britt Stewart,0.0
+29,2,29||Justina Machado||Sasha Farber,0.0
+29,2,29||Kaitlyn Bristowe||Artem Chigvintsev,0.0
+29,2,29||Monica Aldama||Valentin Chmerkovskiy,0.0025
+29,2,29||Nelly||Daniella Karagach,0.0005
+29,2,29||Nev Schulman||Jenna Johnson,0.0
+29,2,29||Skai Jackson||Alan Bersten,0.1515
+29,2,29||Veron Davis||Peta Murgatroyd,0.0
+29,3,29||AJ McLean||Cheryl Burke,0.0
+29,3,29||Anne Heche||Keo Motsepe,0.008
+29,3,29||Carole Baskin||Pasha Pashkov,0.9845
+29,3,29||Chrishell Stause||Gleb Savchenko,0.0
+29,3,29||Jeannie Mai||Brandon Armstrong,0.0
+29,3,29||Jesse Metcalfe||Sharna Burgess,0.001
+29,3,29||Johnny Weir||Britt Stewart,0.0
+29,3,29||Justina Machado||Sasha Farber,0.0015
+29,3,29||Kaitlyn Bristowe||Artem Chigvintsev,0.0
+29,3,29||Monica Aldama||Valentin Chmerkovskiy,0.0
+29,3,29||Nelly||Daniella Karagach,0.0025
+29,3,29||Nev Schulman||Jenna Johnson,0.0
+29,3,29||Skai Jackson||Alan Bersten,0.0025
+29,3,29||Veron Davis||Peta Murgatroyd,0.0
+29,4,29||AJ McLean||Cheryl Burke,0.0
+29,4,29||Anne Heche||Keo Motsepe,0.6435
+29,4,29||Chrishell Stause||Gleb Savchenko,0.001
+29,4,29||Jeannie Mai||Brandon Armstrong,0.119
+29,4,29||Jesse Metcalfe||Sharna Burgess,0.1255
+29,4,29||Johnny Weir||Britt Stewart,0.0
+29,4,29||Justina Machado||Sasha Farber,0.0
+29,4,29||Kaitlyn Bristowe||Artem Chigvintsev,0.0
+29,4,29||Monica Aldama||Valentin Chmerkovskiy,0.0
+29,4,29||Nelly||Daniella Karagach,0.111
+29,4,29||Nev Schulman||Jenna Johnson,0.0
+29,4,29||Skai Jackson||Alan Bersten,0.0
+29,4,29||Veron Davis||Peta Murgatroyd,0.0
+29,5,29||AJ McLean||Cheryl Burke,0.001
+29,5,29||Chrishell Stause||Gleb Savchenko,0.171
+29,5,29||Jeannie Mai||Brandon Armstrong,0.001
+29,5,29||Jesse Metcalfe||Sharna Burgess,0.8165
+29,5,29||Johnny Weir||Britt Stewart,0.0
+29,5,29||Justina Machado||Sasha Farber,0.0
+29,5,29||Kaitlyn Bristowe||Artem Chigvintsev,0.0
+29,5,29||Monica Aldama||Valentin Chmerkovskiy,0.0
+29,5,29||Nelly||Daniella Karagach,0.0015
+29,5,29||Nev Schulman||Jenna Johnson,0.0
+29,5,29||Skai Jackson||Alan Bersten,0.001
+29,5,29||Veron Davis||Peta Murgatroyd,0.008
+29,6,29||AJ McLean||Cheryl Burke,0.0
+29,6,29||Chrishell Stause||Gleb Savchenko,0.0055
+29,6,29||Jeannie Mai||Brandon Armstrong,0.0015
+29,6,29||Johnny Weir||Britt Stewart,0.014
+29,6,29||Justina Machado||Sasha Farber,0.0
+29,6,29||Kaitlyn Bristowe||Artem Chigvintsev,0.0
+29,6,29||Monica Aldama||Valentin Chmerkovskiy,0.0
+29,6,29||Nelly||Daniella Karagach,0.0045
+29,6,29||Nev Schulman||Jenna Johnson,0.0
+29,6,29||Skai Jackson||Alan Bersten,0.5515
+29,6,29||Veron Davis||Peta Murgatroyd,0.423
+29,7,29||AJ McLean||Cheryl Burke,0.011
+29,7,29||Chrishell Stause||Gleb Savchenko,0.0135
+29,7,29||Jeannie Mai||Brandon Armstrong,0.0275
+29,7,29||Johnny Weir||Britt Stewart,0.0005
+29,7,29||Justina Machado||Sasha Farber,0.012
+29,7,29||Kaitlyn Bristowe||Artem Chigvintsev,0.038
+29,7,29||Monica Aldama||Valentin Chmerkovskiy,0.897
+29,7,29||Nelly||Daniella Karagach,0.0
+29,7,29||Nev Schulman||Jenna Johnson,0.0
+29,7,29||Skai Jackson||Alan Bersten,0.0005
+29,8,29||AJ McLean||Cheryl Burke,0.059
+29,8,29||Chrishell Stause||Gleb Savchenko,0.3495
+29,8,29||Johnny Weir||Britt Stewart,0.0005
+29,8,29||Justina Machado||Sasha Farber,0.002
+29,8,29||Kaitlyn Bristowe||Artem Chigvintsev,0.01
+29,8,29||Nelly||Daniella Karagach,0.489
+29,8,29||Nev Schulman||Jenna Johnson,0.0
+29,8,29||Skai Jackson||Alan Bersten,0.09
+29,9,29||AJ McLean||Cheryl Burke,0.472
+29,9,29||Johnny Weir||Britt Stewart,0.0
+29,9,29||Justina Machado||Sasha Farber,0.055
+29,9,29||Kaitlyn Bristowe||Artem Chigvintsev,0.0
+29,9,29||Nelly||Daniella Karagach,0.4475
+29,9,29||Nev Schulman||Jenna Johnson,0.0125
+29,9,29||Skai Jackson||Alan Bersten,0.013
+29,10,29||Johnny Weir||Britt Stewart,0.9385
+29,10,29||Justina Machado||Sasha Farber,0.0845
+29,10,29||Kaitlyn Bristowe||Artem Chigvintsev,0.0
+29,10,29||Nelly||Daniella Karagach,0.024
+29,10,29||Nev Schulman||Jenna Johnson,0.0
+29,10,29||Skai Jackson||Alan Bersten,0.953
+30,2,30||Amanda Kloots||Alan Bersten,0.0
+30,2,30||Brian Austin Green||Sharna Burgess,0.002
+30,2,30||Christine Chiu||Pasha Pashkov,0.0025
+30,2,30||Cody Rigsby||Cheryl Burke,0.002
+30,2,30||Iman Shumpert||Daniella Karagach,0.0005
+30,2,30||Jimmie Allen||Emma Slater,0.0
+30,2,30||JoJo Siwa||Jenna Johnson,0.0
+30,2,30||Kenya Moore||Brandon Armstrong,0.003
+30,2,30||Martin Kove||Britt Stewart,0.987
+30,2,30||Matt James||Lindsay Arnold,0.003
+30,2,30||Melanie C||Gleb Savchenko,0.0
+30,2,30||Melora Hardin||Artem Chigvintsev,0.0
+30,2,"30||Mike ""The Miz"" Mizanin||Witney Carson",0.0
+30,2,30||Olivia Jade||Valentin Chmerkovskiy,0.0
+30,2,30||Suni Lee||Sasha Farber,0.0
+30,3,30||Amanda Kloots||Alan Bersten,0.0
+30,3,30||Brian Austin Green||Sharna Burgess,0.191
+30,3,30||Christine Chiu||Pasha Pashkov,0.005
+30,3,30||Cody Rigsby||Cheryl Burke,0.5195
+30,3,30||Iman Shumpert||Daniella Karagach,0.215
+30,3,30||Jimmie Allen||Emma Slater,0.028
+30,3,30||JoJo Siwa||Jenna Johnson,0.0
+30,3,30||Kenya Moore||Brandon Armstrong,0.0
+30,3,30||Matt James||Lindsay Arnold,0.0405
+30,3,30||Melanie C||Gleb Savchenko,0.0
+30,3,30||Melora Hardin||Artem Chigvintsev,0.0
+30,3,"30||Mike ""The Miz"" Mizanin||Witney Carson",0.0
+30,3,30||Olivia Jade||Valentin Chmerkovskiy,0.0
+30,3,30||Suni Lee||Sasha Farber,0.001
+30,4,30||Amanda Kloots||Alan Bersten,0.0005
+30,4,30||Brian Austin Green||Sharna Burgess,0.987
+30,4,30||Cody Rigsby||Cheryl Burke,0.0005
+30,4,30||Iman Shumpert||Daniella Karagach,0.003
+30,4,30||Jimmie Allen||Emma Slater,0.001
+30,4,30||JoJo Siwa||Jenna Johnson,0.0
+30,4,30||Kenya Moore||Brandon Armstrong,0.011
+30,4,30||Matt James||Lindsay Arnold,0.99
+30,4,30||Melanie C||Gleb Savchenko,0.002
+30,4,30||Melora Hardin||Artem Chigvintsev,0.0
+30,4,"30||Mike ""The Miz"" Mizanin||Witney Carson",0.005
+30,4,30||Olivia Jade||Valentin Chmerkovskiy,0.0
+30,4,30||Suni Lee||Sasha Farber,0.0
+30,5,30||Amanda Kloots||Alan Bersten,0.0
+30,5,30||Cody Rigsby||Cheryl Burke,0.2015
+30,5,30||Iman Shumpert||Daniella Karagach,0.493
+30,5,30||Jimmie Allen||Emma Slater,0.0785
+30,5,30||JoJo Siwa||Jenna Johnson,0.0
+30,5,30||Kenya Moore||Brandon Armstrong,0.0065
+30,5,30||Melanie C||Gleb Savchenko,0.015
+30,5,30||Melora Hardin||Artem Chigvintsev,0.001
+30,5,"30||Mike ""The Miz"" Mizanin||Witney Carson",0.1955
+30,5,30||Olivia Jade||Valentin Chmerkovskiy,0.0055
+30,5,30||Suni Lee||Sasha Farber,0.0035
+30,6,30||Amanda Kloots||Alan Bersten,0.0
+30,6,30||Cody Rigsby||Cheryl Burke,0.012
+30,6,30||Iman Shumpert||Daniella Karagach,0.0
+30,6,30||Jimmie Allen||Emma Slater,0.0
+30,6,30||JoJo Siwa||Jenna Johnson,0.0
+30,6,30||Kenya Moore||Brandon Armstrong,0.888
+30,6,30||Melora Hardin||Artem Chigvintsev,0.042
+30,6,"30||Mike ""The Miz"" Mizanin||Witney Carson",0.0445
+30,6,30||Olivia Jade||Valentin Chmerkovskiy,0.0075
+30,6,30||Suni Lee||Sasha Farber,0.006
+30,7,30||Amanda Kloots||Alan Bersten,0.0415
+30,7,30||Cody Rigsby||Cheryl Burke,0.007
+30,7,30||Iman Shumpert||Daniella Karagach,0.032
+30,7,30||Jimmie Allen||Emma Slater,0.001
+30,7,30||JoJo Siwa||Jenna Johnson,0.0
+30,7,30||Melora Hardin||Artem Chigvintsev,0.0005
+30,7,"30||Mike ""The Miz"" Mizanin||Witney Carson",0.874
+30,7,30||Olivia Jade||Valentin Chmerkovskiy,0.0
+30,7,30||Suni Lee||Sasha Farber,0.044
+30,8,30||Amanda Kloots||Alan Bersten,0.0
+30,8,30||Cody Rigsby||Cheryl Burke,0.0475
+30,8,30||Iman Shumpert||Daniella Karagach,0.2555
+30,8,30||Jimmie Allen||Emma Slater,0.906
+30,8,30||JoJo Siwa||Jenna Johnson,0.0245
+30,8,30||Melora Hardin||Artem Chigvintsev,0.0
+30,8,30||Olivia Jade||Valentin Chmerkovskiy,0.748
+30,8,30||Suni Lee||Sasha Farber,0.0185
+30,9,30||Amanda Kloots||Alan Bersten,0.0
+30,9,30||Cody Rigsby||Cheryl Burke,0.0385
+30,9,30||Iman Shumpert||Daniella Karagach,0.0405
+30,9,30||JoJo Siwa||Jenna Johnson,0.0
+30,9,30||Melora Hardin||Artem Chigvintsev,0.959
+30,9,30||Suni Lee||Sasha Farber,0.962
+31,1,31||Charli D'Amelio||Mark Ballas,0.0
+31,1,31||Cheryl Ladd||Louis van Amstel,0.0005
+31,1,31||Daniel Durant||Britt Stewart,0.0
+31,1,31||Gabby Windey||Valentin Chmerkovskiy,0.0
+31,1,31||Heidi D'Amelio||Artem Chigvintsev,0.0
+31,1,31||Jason Lewis||Peta Murgatroyd,0.372
+31,1,31||Jessie James Decker||Alan Bersten,0.0005
+31,1,31||Jordin Sparks||Brandon Armstrong,0.0
+31,1,31||Joseph Baena||Daniella Karagach,0.0
+31,1,31||Sam Champion||Cheryl Burke,0.0
+31,1,31||Selma Blair||Sasha Farber,0.0
+31,1,31||Shangela||Gleb Savchenko,0.0
+31,1,31||Teresa Giudice||Pasha Pashkov,0.0
+31,1,31||Trevor Donovan||Emma Slater,0.0
+31,1,31||Vinny Guadagnino||Koko Iwasaki,0.627
+31,1,31||Wayne Brady||Witney Carson,0.0
+31,2,31||Charli D'Amelio||Mark Ballas,0.0
+31,2,31||Cheryl Ladd||Louis van Amstel,0.623
+31,2,31||Daniel Durant||Britt Stewart,0.0
+31,2,31||Gabby Windey||Valentin Chmerkovskiy,0.0
+31,2,31||Heidi D'Amelio||Artem Chigvintsev,0.0
+31,2,31||Jessie James Decker||Alan Bersten,0.001
+31,2,31||Jordin Sparks||Brandon Armstrong,0.0005
+31,2,31||Joseph Baena||Daniella Karagach,0.0025
+31,2,31||Sam Champion||Cheryl Burke,0.0005
+31,2,31||Selma Blair||Sasha Farber,0.0
+31,2,31||Shangela||Gleb Savchenko,0.0
+31,2,31||Teresa Giudice||Pasha Pashkov,0.3725
+31,2,31||Trevor Donovan||Emma Slater,0.0
+31,2,31||Vinny Guadagnino||Koko Iwasaki,0.0
+31,2,31||Wayne Brady||Witney Carson,0.0
+31,3,31||Charli D'Amelio||Mark Ballas,0.0
+31,3,31||Cheryl Ladd||Louis van Amstel,0.421
+31,3,31||Daniel Durant||Britt Stewart,0.0
+31,3,31||Gabby Windey||Valentin Chmerkovskiy,0.0
+31,3,31||Heidi D'Amelio||Artem Chigvintsev,0.0
+31,3,31||Jessie James Decker||Alan Bersten,0.001
+31,3,31||Jordin Sparks||Brandon Armstrong,0.0
+31,3,31||Joseph Baena||Daniella Karagach,0.0
+31,3,31||Sam Champion||Cheryl Burke,0.001
+31,3,31||Selma Blair||Sasha Farber,0.001
+31,3,31||Shangela||Gleb Savchenko,0.0
+31,3,31||Trevor Donovan||Emma Slater,0.001
+31,3,31||Vinny Guadagnino||Koko Iwasaki,0.575
+31,3,31||Wayne Brady||Witney Carson,0.0
+31,4,31||Charli D'Amelio||Mark Ballas,0.0
+31,4,31||Daniel Durant||Britt Stewart,0.004
+31,4,31||Gabby Windey||Valentin Chmerkovskiy,0.0
+31,4,31||Heidi D'Amelio||Artem Chigvintsev,0.0
+31,4,31||Jessie James Decker||Alan Bersten,0.001
+31,4,31||Jordin Sparks||Brandon Armstrong,0.0
+31,4,31||Joseph Baena||Daniella Karagach,0.006
+31,4,31||Sam Champion||Cheryl Burke,0.9765
+31,4,31||Selma Blair||Sasha Farber,0.001
+31,4,31||Shangela||Gleb Savchenko,0.0
+31,4,31||Trevor Donovan||Emma Slater,0.0085
+31,4,31||Vinny Guadagnino||Koko Iwasaki,0.003
+31,4,31||Wayne Brady||Witney Carson,0.0
+31,5,31||Charli D'Amelio||Mark Ballas,0.0
+31,5,31||Daniel Durant||Britt Stewart,0.2545
+31,5,31||Gabby Windey||Valentin Chmerkovskiy,0.0
+31,5,31||Heidi D'Amelio||Artem Chigvintsev,0.0
+31,5,31||Jessie James Decker||Alan Bersten,0.0015
+31,5,31||Jordin Sparks||Brandon Armstrong,0.001
+31,5,31||Joseph Baena||Daniella Karagach,0.1615
+31,5,31||Selma Blair||Sasha Farber,0.0
+31,5,31||Shangela||Gleb Savchenko,0.0005
+31,5,31||Trevor Donovan||Emma Slater,0.0015
+31,5,31||Vinny Guadagnino||Koko Iwasaki,0.5795
+31,5,31||Wayne Brady||Witney Carson,0.0
+31,6,31||Charli D'Amelio||Mark Ballas,0.0
+31,6,31||Daniel Durant||Britt Stewart,0.0065
+31,6,31||Gabby Windey||Valentin Chmerkovskiy,0.0
+31,6,31||Heidi D'Amelio||Artem Chigvintsev,0.001
+31,6,31||Jessie James Decker||Alan Bersten,0.385
+31,6,31||Jordin Sparks||Brandon Armstrong,0.0075
+31,6,31||Shangela||Gleb Savchenko,0.0005
+31,6,31||Trevor Donovan||Emma Slater,0.009
+31,6,31||Vinny Guadagnino||Koko Iwasaki,0.5845
+31,6,31||Wayne Brady||Witney Carson,0.006
+31,7,31||Charli D'Amelio||Mark Ballas,0.0
+31,7,31||Daniel Durant||Britt Stewart,0.0075
+31,7,31||Gabby Windey||Valentin Chmerkovskiy,0.0125
+31,7,31||Heidi D'Amelio||Artem Chigvintsev,0.0355
+31,7,31||Jordin Sparks||Brandon Armstrong,0.4055
+31,7,31||Shangela||Gleb Savchenko,0.005
+31,7,31||Trevor Donovan||Emma Slater,0.0005
+31,7,31||Vinny Guadagnino||Koko Iwasaki,0.5325
+31,7,31||Wayne Brady||Witney Carson,0.001
+31,8,31||Charli D'Amelio||Mark Ballas,0.0
+31,8,31||Daniel Durant||Britt Stewart,0.0305
+31,8,31||Gabby Windey||Valentin Chmerkovskiy,0.0215
+31,8,31||Heidi D'Amelio||Artem Chigvintsev,0.966
+31,8,31||Shangela||Gleb Savchenko,0.02
+31,8,31||Trevor Donovan||Emma Slater,0.028
+31,8,31||Vinny Guadagnino||Koko Iwasaki,0.934
+31,8,31||Wayne Brady||Witney Carson,0.0
+31,9,31||Charli D'Amelio||Mark Ballas,0.0
+31,9,31||Daniel Durant||Britt Stewart,0.9665
+31,9,31||Gabby Windey||Valentin Chmerkovskiy,0.0
+31,9,31||Shangela||Gleb Savchenko,0.091
+31,9,31||Trevor Donovan||Emma Slater,0.859
+31,9,31||Wayne Brady||Witney Carson,0.0835
+32,1,32||Adrian Peterson||Britt Stewart,0.0
+32,1,32||Alyson Hannigan||Sasha Farber,0.0025
+32,1,32||Ariana Madix||Pasha Pashkov,0.0
+32,1,32||Barry Williams||Peta Murgatroyd,0.0
+32,1,32||Charity Lawson||Artem Chigvintsev,0.0
+32,1,32||Harry Jowsey||Rylee Arnold,0.1745
+32,1,32||Jamie Lynn Spears||Alan Bersten,0.0
+32,1,32||Jason Mraz||Daniella Karagach,0.0
+32,1,32||Lele Pons||Brandon Armstrong,0.0
+32,1,32||Matt Walsh||Koko Iwasaki,0.698
+32,1,32||Mauricio Umansky||Emma Slater,0.0005
+32,1,32||Mira Sorvino||Gleb Savchenko,0.0
+32,1,32||Tyson Beckford||Jenna Johnson,0.1245
+32,1,32||Xochitl Gomez||Valentin Chmerkovskiy,0.0
+32,2,32||Adrian Peterson||Britt Stewart,0.118
+32,2,32||Alyson Hannigan||Sasha Farber,0.0
+32,2,32||Ariana Madix||Pasha Pashkov,0.0
+32,2,32||Barry Williams||Peta Murgatroyd,0.1125
+32,2,32||Charity Lawson||Artem Chigvintsev,0.0
+32,2,32||Harry Jowsey||Rylee Arnold,0.1325
+32,2,32||Jamie Lynn Spears||Alan Bersten,0.0205
+32,2,32||Jason Mraz||Daniella Karagach,0.0
+32,2,32||Lele Pons||Brandon Armstrong,0.0
+32,2,32||Mauricio Umansky||Emma Slater,0.6165
+32,2,32||Mira Sorvino||Gleb Savchenko,0.0
+32,2,32||Tyson Beckford||Jenna Johnson,0.0
+32,2,32||Xochitl Gomez||Valentin Chmerkovskiy,0.0
+32,3,32||Adrian Peterson||Britt Stewart,0.01
+32,3,32||Alyson Hannigan||Sasha Farber,0.0055
+32,3,32||Ariana Madix||Pasha Pashkov,0.0
+32,3,32||Barry Williams||Peta Murgatroyd,0.001
+32,3,32||Charity Lawson||Artem Chigvintsev,0.0
+32,3,32||Harry Jowsey||Rylee Arnold,0.002
+32,3,32||Jason Mraz||Daniella Karagach,0.0
+32,3,32||Lele Pons||Brandon Armstrong,0.0
+32,3,32||Mauricio Umansky||Emma Slater,0.0065
+32,3,32||Mira Sorvino||Gleb Savchenko,0.0
+32,3,32||Tyson Beckford||Jenna Johnson,0.975
+32,3,32||Xochitl Gomez||Valentin Chmerkovskiy,0.0
+32,4,32||Adrian Peterson||Britt Stewart,0.0495
+32,4,32||Alyson Hannigan||Sasha Farber,0.3875
+32,4,32||Ariana Madix||Pasha Pashkov,0.0
+32,4,32||Barry Williams||Peta Murgatroyd,0.395
+32,4,32||Charity Lawson||Artem Chigvintsev,0.0
+32,4,32||Harry Jowsey||Rylee Arnold,0.007
+32,4,32||Jason Mraz||Daniella Karagach,0.0
+32,4,32||Lele Pons||Brandon Armstrong,0.0
+32,4,32||Mauricio Umansky||Emma Slater,0.15
+32,4,32||Mira Sorvino||Gleb Savchenko,0.011
+32,4,32||Xochitl Gomez||Valentin Chmerkovskiy,0.0
+32,5,32||Alyson Hannigan||Sasha Farber,0.236
+32,5,32||Ariana Madix||Pasha Pashkov,0.0
+32,5,32||Barry Williams||Peta Murgatroyd,0.002
+32,5,32||Charity Lawson||Artem Chigvintsev,0.0
+32,5,32||Harry Jowsey||Rylee Arnold,0.556
+32,5,32||Jason Mraz||Daniella Karagach,0.0
+32,5,32||Lele Pons||Brandon Armstrong,0.001
+32,5,32||Mauricio Umansky||Emma Slater,0.0005
+32,5,32||Mira Sorvino||Gleb Savchenko,0.2045
+32,5,32||Xochitl Gomez||Valentin Chmerkovskiy,0.0
+32,6,32||Alyson Hannigan||Sasha Farber,0.275
+32,6,32||Ariana Madix||Pasha Pashkov,0.0
+32,6,32||Barry Williams||Peta Murgatroyd,0.1285
+32,6,32||Charity Lawson||Artem Chigvintsev,0.0
+32,6,32||Harry Jowsey||Rylee Arnold,0.4715
+32,6,32||Jason Mraz||Daniella Karagach,0.0
+32,6,32||Lele Pons||Brandon Armstrong,0.0
+32,6,32||Mauricio Umansky||Emma Slater,0.125
+32,6,32||Xochitl Gomez||Valentin Chmerkovskiy,0.0
+32,7,32||Alyson Hannigan||Sasha Farber,0.155
+32,7,32||Ariana Madix||Pasha Pashkov,0.0
+32,7,32||Barry Williams||Peta Murgatroyd,0.31
+32,7,32||Charity Lawson||Artem Chigvintsev,0.0405
+32,7,32||Harry Jowsey||Rylee Arnold,0.3865
+32,7,32||Jason Mraz||Daniella Karagach,0.057
+32,7,32||Lele Pons||Brandon Armstrong,0.05
+32,7,32||Xochitl Gomez||Valentin Chmerkovskiy,0.001
+32,8,32||Alyson Hannigan||Sasha Farber,0.0105
+32,8,32||Ariana Madix||Pasha Pashkov,0.001
+32,8,32||Barry Williams||Peta Murgatroyd,0.2175
+32,8,32||Charity Lawson||Artem Chigvintsev,0.005
+32,8,32||Harry Jowsey||Rylee Arnold,0.4985
+32,8,32||Jason Mraz||Daniella Karagach,0.2665
+32,8,32||Xochitl Gomez||Valentin Chmerkovskiy,0.001
+32,9,32||Alyson Hannigan||Sasha Farber,0.164
+32,9,32||Ariana Madix||Pasha Pashkov,0.0545
+32,9,32||Charity Lawson||Artem Chigvintsev,0.035
+32,9,32||Harry Jowsey||Rylee Arnold,0.7465
+32,9,32||Jason Mraz||Daniella Karagach,0.0
+32,9,32||Xochitl Gomez||Valentin Chmerkovskiy,0.0
+33,2,33||Anna Delvey||Ezra Sosa,0.78
+33,2,33||Brooks Nader||Gleb Savchenko,0.0015
+33,2,33||Chandler Kinney||Brandon Armstrong,0.0
+33,2,33||Danny Amendola||Witney Carson,0.0
+33,2,33||Dwight Howard||Daniella Karagach,0.0
+33,2,33||Eric Roberts||Britt Stewart,0.5055
+33,2,33||Ilona Maher||Alan Bersten,0.0005
+33,2,33||Jenn Tran||Sasha Farber,0.004
+33,2,33||Joey Graziadei||Jenna Johnson,0.0
+33,2,33||Phaedra Parks||Val Chmerkovskiy,0.0
+33,2,33||Reginald VelJohnson||Emma Slater,0.476
+33,2,33||Stephen Nedoroscik||Rylee Arnold,0.0
+33,2,33||Tori Spelling||Pasha Pashkov,0.2325
+33,3,33||Brooks Nader||Gleb Savchenko,0.002
+33,3,33||Chandler Kinney||Brandon Armstrong,0.0005
+33,3,33||Danny Amendola||Witney Carson,0.0065
+33,3,33||Dwight Howard||Daniella Karagach,0.0025
+33,3,33||Eric Roberts||Britt Stewart,0.9905
+33,3,33||Ilona Maher||Alan Bersten,0.003
+33,3,33||Jenn Tran||Sasha Farber,0.002
+33,3,33||Joey Graziadei||Jenna Johnson,0.0
+33,3,33||Phaedra Parks||Val Chmerkovskiy,0.008
+33,3,33||Reginald VelJohnson||Emma Slater,0.9825
+33,3,33||Stephen Nedoroscik||Rylee Arnold,0.0025
+33,4,33||Brooks Nader||Gleb Savchenko,0.257
+33,4,33||Chandler Kinney||Brandon Armstrong,0.062
+33,4,33||Danny Amendola||Witney Carson,0.0
+33,4,33||Dwight Howard||Daniella Karagach,0.507
+33,4,33||Ilona Maher||Alan Bersten,0.059
+33,4,33||Jenn Tran||Sasha Farber,0.052
+33,4,33||Joey Graziadei||Jenna Johnson,0.0
+33,4,33||Phaedra Parks||Val Chmerkovskiy,0.061
+33,4,33||Stephen Nedoroscik||Rylee Arnold,0.002
+33,5,33||Chandler Kinney||Brandon Armstrong,0.0
+33,5,33||Danny Amendola||Witney Carson,0.015
+33,5,33||Dwight Howard||Daniella Karagach,0.2015
+33,5,33||Ilona Maher||Alan Bersten,0.001
+33,5,33||Jenn Tran||Sasha Farber,0.021
+33,5,33||Joey Graziadei||Jenna Johnson,0.004
+33,5,33||Phaedra Parks||Val Chmerkovskiy,0.5745
+33,5,33||Stephen Nedoroscik||Rylee Arnold,0.183
+33,6,33||Chandler Kinney||Brandon Armstrong,0.002
+33,6,33||Danny Amendola||Witney Carson,0.167
+33,6,33||Dwight Howard||Daniella Karagach,0.0165
+33,6,33||Ilona Maher||Alan Bersten,0.5675
+33,6,33||Jenn Tran||Sasha Farber,0.0845
+33,6,33||Joey Graziadei||Jenna Johnson,0.002
+33,6,33||Stephen Nedoroscik||Rylee Arnold,0.1605
+33,7,33||Chandler Kinney||Brandon Armstrong,0.0
+33,7,33||Danny Amendola||Witney Carson,0.109
+33,7,33||Dwight Howard||Daniella Karagach,0.773
+33,7,33||Ilona Maher||Alan Bersten,0.075
+33,7,33||Joey Graziadei||Jenna Johnson,0.0
+33,7,33||Stephen Nedoroscik||Rylee Arnold,0.043
+34,2,34||Alix Earle||Val Chmerkovskiy (Joey Graziadei week 9),0.0005
+34,2,34||Andy Richter||Emma Slater/Kaitlyn Bristowe (week 9),0.461
+34,2,34||Baron Davis||Britt Stewart,0.5385
+34,2,34||Corey Feldman||Jenna Johnson,0.9945
+34,2,34||Danielle Fishel||Pasha Pashkov,0.0045
+34,2,34||Dylan Efron||Daniella Karagach (Rumer Willis week 9),0.0005
+34,2,34||Elaine Hendrix||Alan Bersten (Rashad Jennings week 9),0.0
+34,2,34||Hilaria Baldwin||Gleb Savchenko,0.0
+34,2,34||Jen Affleck||Jan Ravnik,0.0
+34,2,34||Jordan Chiles||Ezra Sosa (Apolo Anton Ohno week 9),0.0
+34,2,34||Lauren Jauregui||Brandon Armstrong,0.0005
+34,2,34||Robert Irwin||Witney Carson (Xoshitl Gomez week 9),0.0
+34,2,34||Scott Hoying||Rylee Arnold,0.0
+34,2,34||Whitney Leavitt||Mark Ballas,0.0
+34,3,34||Alix Earle||Val Chmerkovskiy (Joey Graziadei week 9),0.0
+34,3,34||Andy Richter||Emma Slater/Kaitlyn Bristowe (week 9),0.177
+34,3,34||Danielle Fishel||Pasha Pashkov,0.0045
+34,3,34||Dylan Efron||Daniella Karagach (Rumer Willis week 9),0.0
+34,3,34||Elaine Hendrix||Alan Bersten (Rashad Jennings week 9),0.002
+34,3,34||Hilaria Baldwin||Gleb Savchenko,0.0
+34,3,34||Jen Affleck||Jan Ravnik,0.01
+34,3,34||Jordan Chiles||Ezra Sosa (Apolo Anton Ohno week 9),0.0
+34,3,34||Lauren Jauregui||Brandon Armstrong,0.806
+34,3,34||Robert Irwin||Witney Carson (Xoshitl Gomez week 9),0.0
+34,3,34||Scott Hoying||Rylee Arnold,0.0005
+34,3,34||Whitney Leavitt||Mark Ballas,0.0
+34,4,34||Alix Earle||Val Chmerkovskiy (Joey Graziadei week 9),0.0
+34,4,34||Andy Richter||Emma Slater/Kaitlyn Bristowe (week 9),0.4475
+34,4,34||Danielle Fishel||Pasha Pashkov,0.178
+34,4,34||Dylan Efron||Daniella Karagach (Rumer Willis week 9),0.011
+34,4,34||Elaine Hendrix||Alan Bersten (Rashad Jennings week 9),0.0005
+34,4,34||Hilaria Baldwin||Gleb Savchenko,0.0515
+34,4,34||Jen Affleck||Jan Ravnik,0.0095
+34,4,34||Jordan Chiles||Ezra Sosa (Apolo Anton Ohno week 9),0.0
+34,4,34||Robert Irwin||Witney Carson (Xoshitl Gomez week 9),0.084
+34,4,34||Scott Hoying||Rylee Arnold,0.218
+34,4,34||Whitney Leavitt||Mark Ballas,0.0
+34,6,34||Alix Earle||Val Chmerkovskiy (Joey Graziadei week 9),0.0015
+34,6,34||Andy Richter||Emma Slater/Kaitlyn Bristowe (week 9),0.4905
+34,6,34||Danielle Fishel||Pasha Pashkov,0.0005
+34,6,34||Dylan Efron||Daniella Karagach (Rumer Willis week 9),0.0065
+34,6,34||Elaine Hendrix||Alan Bersten (Rashad Jennings week 9),0.0
+34,6,34||Jen Affleck||Jan Ravnik,0.0065
+34,6,34||Jordan Chiles||Ezra Sosa (Apolo Anton Ohno week 9),0.0
+34,6,34||Robert Irwin||Witney Carson (Xoshitl Gomez week 9),0.0
+34,6,34||Scott Hoying||Rylee Arnold,0.4945
+34,6,34||Whitney Leavitt||Mark Ballas,0.0
+34,7,34||Alix Earle||Val Chmerkovskiy (Joey Graziadei week 9),0.0
+34,7,34||Andy Richter||Emma Slater/Kaitlyn Bristowe (week 9),0.5035
+34,7,34||Danielle Fishel||Pasha Pashkov,0.0075
+34,7,34||Dylan Efron||Daniella Karagach (Rumer Willis week 9),0.001
+34,7,34||Elaine Hendrix||Alan Bersten (Rashad Jennings week 9),0.256
+34,7,34||Jen Affleck||Jan Ravnik,0.229
+34,7,34||Jordan Chiles||Ezra Sosa (Apolo Anton Ohno week 9),0.002
+34,7,34||Robert Irwin||Witney Carson (Xoshitl Gomez week 9),0.0005
+34,7,34||Whitney Leavitt||Mark Ballas,0.0005
+34,8,34||Alix Earle||Val Chmerkovskiy (Joey Graziadei week 9),0.013
+34,8,34||Andy Richter||Emma Slater/Kaitlyn Bristowe (week 9),0.438
+34,8,34||Danielle Fishel||Pasha Pashkov,0.432
+34,8,34||Dylan Efron||Daniella Karagach (Rumer Willis week 9),0.032
+34,8,34||Elaine Hendrix||Alan Bersten (Rashad Jennings week 9),0.0445
+34,8,34||Jordan Chiles||Ezra Sosa (Apolo Anton Ohno week 9),0.0045
+34,8,34||Robert Irwin||Witney Carson (Xoshitl Gomez week 9),0.0345
+34,8,34||Whitney Leavitt||Mark Ballas,0.0015
+34,9,34||Alix Earle||Val Chmerkovskiy (Joey Graziadei week 9),0.016
+34,9,34||Andy Richter||Emma Slater/Kaitlyn Bristowe (week 9),0.8735
+34,9,34||Dylan Efron||Daniella Karagach (Rumer Willis week 9),0.0
+34,9,34||Elaine Hendrix||Alan Bersten (Rashad Jennings week 9),0.07
+34,9,34||Jordan Chiles||Ezra Sosa (Apolo Anton Ohno week 9),0.0345
+34,9,34||Robert Irwin||Witney Carson (Xoshitl Gomez week 9),0.0
+34,9,34||Whitney Leavitt||Mark Ballas,0.006
+34,10,34||Alix Earle||Val Chmerkovskiy (Joey Graziadei week 9),0.0
+34,10,34||Dylan Efron||Daniella Karagach (Rumer Willis week 9),0.446
+34,10,34||Elaine Hendrix||Alan Bersten (Rashad Jennings week 9),0.136
+34,10,34||Jordan Chiles||Ezra Sosa (Apolo Anton Ohno week 9),0.1135
+34,10,34||Robert Irwin||Witney Carson (Xoshitl Gomez week 9),0.0
+34,10,34||Whitney Leavitt||Mark Ballas,0.3045

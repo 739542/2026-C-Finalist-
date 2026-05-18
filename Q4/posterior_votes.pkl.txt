@@ -1,0 +1,4 @@
+posterior[(season, week)] = {
+  "ids": [pair_id1, pair_id2, ...],    # 与当周 C_{s,t} 同一“组合标识”体系
+  "samples": np.ndarray shape (M, n)    # 每行一个样本 v_{s,t}^{(m)}，行和=1
+}
